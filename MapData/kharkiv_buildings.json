@@ -1,0 +1,880 @@
+{
+  "version": 0.6,
+  "generator": "Overpass API via overpass-rust v.0.5.0",
+  "osm3s": {
+    "timestamp_osm_base": "2026-12-31T11:51:36Z",
+    "copyright": "The data included in this document is from www.openstreetmap.org. The data is made available under ODbL."
+  },
+  "elements": [
+
+{
+  "type": "way",
+  "id": 89503780,
+  "center": {
+    "lat": 50.0058448,
+    "lon": 36.2331344
+  },
+  "tags": {
+    "addr:housenumber": "2",
+    "addr:street": "вулиця Трінклера",
+    "building": "apartments",
+    "building:entrances": "1",
+    "building:levels": "6",
+    "roof:levels": "0",
+    "roof:shape": "many",
+    "wheelchair": "yes"
+  }
+},
+{
+  "type": "way",
+  "id": 102565210,
+  "center": {
+    "lat": 50.0061120,
+    "lon": 36.2341789
+  },
+  "tags": {
+    "addr:housenumber": "10",
+    "addr:postcode": "61058",
+    "addr:street": "проспект Незалежності",
+    "building": "office",
+    "building:entrances": "1",
+    "building:levels": "5",
+    "name": "ТОЦ Квартал",
+    "roof:shape": "flat"
+  }
+},
+{
+  "type": "way",
+  "id": 102565214,
+  "center": {
+    "lat": 50.0058213,
+    "lon": 36.2347460
+  },
+  "tags": {
+    "addr:housenumber": "10-А",
+    "addr:street": "проспект Незалежності",
+    "building": "retail",
+    "building:levels": "2",
+    "roof:shape": "flat"
+  }
+},
+{
+  "type": "way",
+  "id": 102676333,
+  "center": {
+    "lat": 50.0035597,
+    "lon": 36.2333632
+  },
+  "tags": {
+    "addr:housenumber": "37-Б",
+    "addr:street": "Сумська вулиця",
+    "building": "retail",
+    "roof:shape": "gabled"
+  }
+},
+{
+  "type": "way",
+  "id": 108448647,
+  "center": {
+    "lat": 50.0063748,
+    "lon": 36.2326420
+  },
+  "tags": {
+    "addr:housenumber": "2",
+    "addr:street": "проспект Незалежності",
+    "building": "hotel",
+    "building:levels": "13",
+    "internet_access": "wlan",
+    "name": "Kharkiv Palace",
+    "name:en": "Kharkiv Palace",
+    "name:uk": "Kharkiv Palace",
+    "opening_hours": "24/7",
+    "roof:shape": "flat",
+    "stars": "5",
+    "tourism": "hotel",
+    "website": "https://kharkiv-palace.com/",
+    "wheelchair": "yes",
+    "wikidata": "Q16713591",
+    "wikipedia": "uk:Харків Палац (готель)"
+  }
+},
+{
+  "type": "way",
+  "id": 109735674,
+  "center": {
+    "lat": 50.0053937,
+    "lon": 36.2243540
+  },
+  "tags": {
+    "addr:housenumber": "1",
+    "addr:street": "проспект Незалежності",
+    "building": "apartments",
+    "building:colour": "#8c867e",
+    "building:entrances": "5",
+    "building:flats": "87",
+    "building:levels": "5",
+    "name:en": "Architectural monument: Tabachnyk House (1927—1931)",
+    "name:uk": "Пам'ятка архітектури: Будинок «Табачник» (1927—1931)",
+    "roof:colour": "#9caaa1",
+    "roof:levels": "0",
+    "roof:shape": "hipped",
+    "wikidata": "Q122299749",
+    "wikimedia_commons": "File:Загальний вигляд будинку «Табачник» після вибуху російської ракети.jpg",
+    "wikipedia": "uk:Будинок «Табачник»"
+  }
+},
+{
+  "type": "way",
+  "id": 120418257,
+  "center": {
+    "lat": 50.0031769,
+    "lon": 36.2337884
+  },
+  "tags": {
+    "building": "retail",
+    "roof:shape": "hipped"
+  }
+},
+{
+  "type": "way",
+  "id": 128916041,
+  "center": {
+    "lat": 50.0037346,
+    "lon": 36.2304021
+  },
+  "tags": {
+    "amenity": "restaurant",
+    "building": "yes",
+    "cuisine": "pizza",
+    "name": "Ti Amo"
+  }
+},
+{
+  "type": "way",
+  "id": 181582281,
+  "center": {
+    "lat": 50.0035884,
+    "lon": 36.2343030
+  },
+  "tags": {
+    "addr:housenumber": "37/1",
+    "addr:street": "Сумська вулиця",
+    "building": "civic",
+    "building:colour": "#f3fa96",
+    "building:levels": "2",
+    "roof:colour": "#638893",
+    "roof:shape": "hipped"
+  }
+},
+{
+  "type": "way",
+  "id": 181582501,
+  "center": {
+    "lat": 50.0063332,
+    "lon": 36.2337248
+  },
+  "tags": {
+    "addr:housenumber": "8",
+    "building": "yes",
+    "building:levels": "14",
+    "email": "reservation@hotel.kharkov.com",
+    "name": "Харків",
+    "name:en": "Kharkiv",
+    "name:uk": "Харків",
+    "phone": "+380 57 758 0153",
+    "postal_code": "61022",
+    "roof:shape": "flat",
+    "tourism": "hotel",
+    "website": "https://www.hotel.kharkov.com"
+  }
+},
+{
+  "type": "way",
+  "id": 182033633,
+  "center": {
+    "lat": 50.0053543,
+    "lon": 36.2345393
+  },
+  "tags": {
+    "addr:housenumber": "12",
+    "addr:street": "проспект Незалежності",
+    "building": "yes",
+    "building:colour": "#fff7bf",
+    "building:levels": "2",
+    "height": "14.5",
+    "name": "Кафедра анатомії людини Харківського національного медичного університету",
+    "name:en": "The Department of Human Anatomy of Kharkiv National Medical University",
+    "name:uk": "Кафедра анатомії людини Харківського національного медичного університету",
+    "roof:colour": "#a0afa8",
+    "roof:height": "1.5",
+    "roof:shape": "hipped",
+    "website": "https://knmu.edu.ua/departments/kafedra-anatomiyi-lyudyny-klinichnoyi-anatomiyi-ta-operatyvnoyi-hirurgiyi/"
+  }
+},
+{
+  "type": "way",
+  "id": 183042069,
+  "center": {
+    "lat": 50.0039260,
+    "lon": 36.2254000
+  },
+  "tags": {
+    "attraction": "animal",
+    "building": "yes",
+    "building:colour": "#757268",
+    "building:levels": "2",
+    "name": "Будинок приматів",
+    "name:en": "House of primates",
+    "name:ru": "Дом приматов",
+    "name:uk": "Будинок приматів",
+    "roof:colour": "#c4c5b6",
+    "roof:shape": "flat"
+  }
+},
+{
+  "type": "way",
+  "id": 183042097,
+  "center": {
+    "lat": 50.0033753,
+    "lon": 36.2279060
+  },
+  "tags": {
+    "building": "yes",
+    "check_date": "2025-09-29"
+  }
+},
+{
+  "type": "way",
+  "id": 183428858,
+  "center": {
+    "lat": 50.0062610,
+    "lon": 36.2243662
+  },
+  "tags": {
+    "addr:city": "Харків",
+    "addr:housenumber": "3",
+    "addr:street": "вулиця Юри Зойфера",
+    "building": "apartments",
+    "building:colour": "#c9bdb1",
+    "building:flats": "60",
+    "building:levels": "6",
+    "roof:colour": "#cacbc4",
+    "roof:shape": "hipped"
+  }
+},
+{
+  "type": "way",
+  "id": 183428902,
+  "center": {
+    "lat": 50.0050004,
+    "lon": 36.2346872
+  },
+  "tags": {
+    "addr:housenumber": "8",
+    "addr:street": "майдан Свободи",
+    "building": "office",
+    "building:entrances": "1",
+    "building:levels": "6",
+    "roof:levels": "0",
+    "roof:shape": "many"
+  }
+},
+{
+  "type": "way",
+  "id": 377634634,
+  "center": {
+    "lat": 50.0074720,
+    "lon": 36.2250852
+  },
+  "tags": {
+    "addr:housenumber": "5 (п1-п8)",
+    "addr:street": "проспект Незалежності",
+    "building": "apartments",
+    "building:colour": "#96968f",
+    "building:flats": "144",
+    "building:levels": "8",
+    "roof:colour": "#d1e6e7",
+    "roof:levels": "0",
+    "roof:shape": "hipped"
+  }
+},
+{
+  "type": "way",
+  "id": 403958457,
+  "center": {
+    "lat": 50.0057009,
+    "lon": 36.2259229
+  },
+  "tags": {
+    "building": "service",
+    "building:levels": "1",
+    "power": "substation",
+    "roof:shape": "flat",
+    "substation": "minor_distribution"
+  }
+},
+{
+  "type": "way",
+  "id": 459058531,
+  "center": {
+    "lat": 50.0035625,
+    "lon": 36.2316043
+  },
+  "tags": {
+    "amenity": "restaurant",
+    "building": "yes",
+    "internet_access": "wlan",
+    "name": "Терем",
+    "name:uk": "Терем"
+  }
+},
+{
+  "type": "way",
+  "id": 506963199,
+  "center": {
+    "lat": 50.0034920,
+    "lon": 36.2323121
+  },
+  "tags": {
+    "addr:housenumber": "37-Б",
+    "addr:street": "Сумська вулиця",
+    "amenity": "restaurant",
+    "building": "yes",
+    "cuisine": "italian;european;kebab;seafood",
+    "name": "True Price Сад Шевченко",
+    "name:en": "True Price sad Shevchenko",
+    "name:ru": "True Price Сад Шевченко",
+    "name:uk": "True Price Сад Шевченко",
+    "opening_hours": "Mo-Su 10:00-23:00",
+    "phone": "066 9 333 4 55",
+    "website": "https://trueprice.ua/main/sad_shevchenko/"
+  }
+},
+{
+  "type": "way",
+  "id": 506963216,
+  "center": {
+    "lat": 50.0040177,
+    "lon": 36.2322531
+  },
+  "tags": {
+    "building": "retail",
+    "name": "Кулиничі",
+    "name:uk": "Кулиничі",
+    "roof:shape": "flat"
+  }
+},
+{
+  "type": "way",
+  "id": 604256092,
+  "center": {
+    "lat": 50.0039207,
+    "lon": 36.2327530
+  },
+  "tags": {
+    "building": "service",
+    "building:levels": "1",
+    "roof:shape": "flat"
+  }
+},
+{
+  "type": "way",
+  "id": 722629178,
+  "center": {
+    "lat": 50.0039303,
+    "lon": 36.2312186
+  },
+  "tags": {
+    "addr:housenumber": "35-А",
+    "addr:street": "Сумская вулиця",
+    "amenity": "restaurant",
+    "building": "yes",
+    "cuisine": "georgian",
+    "name": "Той самий Баранчик",
+    "name:en": "The same Baranchyk",
+    "name:uk": "Той самий Баранчик",
+    "opening_hours": "Mo-Su 12:00-23:00",
+    "phone": "+380 50 352 5202",
+    "website": "https://www.instagram.com/barashek.kharkov/",
+    "wheelchair": "limited"
+  }
+},
+{
+  "type": "way",
+  "id": 749921078,
+  "center": {
+    "lat": 50.0045017,
+    "lon": 36.2256906
+  },
+  "tags": {
+    "building": "office",
+    "building:colour": "#edeb80",
+    "building:levels": "3",
+    "name": "Адміністрація",
+    "name:en": "Administration",
+    "name:uk": "Адміністрація",
+    "roof:colour": "#5c6c50",
+    "roof:shape": "hipped"
+  }
+},
+{
+  "type": "way",
+  "id": 878963513,
+  "center": {
+    "lat": 50.0053241,
+    "lon": 36.2293839
+  },
+  "tags": {
+    "building": "service",
+    "building:levels": "1",
+    "material": "glass",
+    "roof:shape": "flat"
+  }
+},
+{
+  "type": "way",
+  "id": 887876784,
+  "center": {
+    "lat": 50.0037755,
+    "lon": 36.2245082
+  },
+  "tags": {
+    "building": "service",
+    "building:colour": "#d0b496",
+    "building:levels": "1",
+    "roof:colour": "#656d78",
+    "roof:shape": "flat"
+  }
+},
+{
+  "type": "way",
+  "id": 887876796,
+  "center": {
+    "lat": 50.0043970,
+    "lon": 36.2250942
+  },
+  "tags": {
+    "building": "retail",
+    "building:colour": "#89887d",
+    "building:levels": "1",
+    "levels": "1",
+    "name": "Магазин сувенірів",
+    "name:ru": "Магазин сувениров",
+    "name:uk": "Магазин сувенірів",
+    "roof:colour": "#c8c5b4",
+    "roof:shape": "flat"
+  }
+},
+{
+  "type": "way",
+  "id": 887876797,
+  "center": {
+    "lat": 50.0043065,
+    "lon": 36.2247025
+  },
+  "tags": {
+    "building": "service",
+    "building:colour": "#89887d",
+    "building:levels": "1",
+    "roof:colour": "#c8c5b4",
+    "roof:shape": "flat"
+  }
+},
+{
+  "type": "way",
+  "id": 887876825,
+  "center": {
+    "lat": 50.0036043,
+    "lon": 36.2265647
+  },
+  "tags": {
+    "building": "civic",
+    "building:colour": "#78733d",
+    "building:levels": "1",
+    "roof:colour": "#8b8972",
+    "roof:shape": "flat"
+  }
+},
+{
+  "type": "way",
+  "id": 887876858,
+  "center": {
+    "lat": 50.0036640,
+    "lon": 36.2274138
+  },
+  "tags": {
+    "building": "civic",
+    "building:colour": "#a6a499",
+    "building:levels": "1",
+    "name": "Пінгвін Гумбольдта",
+    "name:en": "Humboldt penguin",
+    "name:ru": "Пингвин Гумбольдта",
+    "name:uk": "Пінгвін Гумбольдта",
+    "roof:colour": "#fff8e4",
+    "roof:shape": "flat"
+  }
+},
+{
+  "type": "way",
+  "id": 887876861,
+  "center": {
+    "lat": 50.0030328,
+    "lon": 36.2274328
+  },
+  "tags": {
+    "attraction": "animal",
+    "building": "yes",
+    "check_date": "2025-09-29"
+  }
+},
+{
+  "type": "way",
+  "id": 888092079,
+  "center": {
+    "lat": 50.0033330,
+    "lon": 36.2302062
+  },
+  "tags": {
+    "amenity": "shelter",
+    "building": "yes",
+    "shelter_type": "gazebo"
+  }
+},
+{
+  "type": "way",
+  "id": 998113566,
+  "center": {
+    "lat": 50.0057279,
+    "lon": 36.2319231
+  },
+  "tags": {
+    "building": "service",
+    "building:levels": "1",
+    "layer": "1"
+  }
+},
+{
+  "type": "way",
+  "id": 1342125212,
+  "center": {
+    "lat": 50.0052607,
+    "lon": 36.2322637
+  },
+  "tags": {
+    "building": "retail",
+    "building:levels": "1"
+  }
+},
+{
+  "type": "way",
+  "id": 1349243182,
+  "center": {
+    "lat": 50.0036800,
+    "lon": 36.2295282
+  },
+  "tags": {
+    "building": "guardhouse",
+    "building:levels": "1",
+    "roof:shape": "flat"
+  }
+},
+{
+  "type": "way",
+  "id": 1349256254,
+  "center": {
+    "lat": 50.0037205,
+    "lon": 36.2284515
+  },
+  "tags": {
+    "building": "service",
+    "building:levels": "1",
+    "roof:colour": "#515846",
+    "roof:shape": "flat"
+  }
+},
+{
+  "type": "way",
+  "id": 1349256304,
+  "center": {
+    "lat": 50.0044879,
+    "lon": 36.2262625
+  },
+  "tags": {
+    "building": "garages"
+  }
+},
+{
+  "type": "way",
+  "id": 1349256336,
+  "center": {
+    "lat": 50.0044198,
+    "lon": 36.2296116
+  },
+  "tags": {
+    "building": "guardhouse",
+    "building:levels": "1",
+    "roof:shape": "flat"
+  }
+},
+{
+  "type": "way",
+  "id": 1349264699,
+  "center": {
+    "lat": 50.0037312,
+    "lon": 36.2338946
+  },
+  "tags": {
+    "building": "service",
+    "building:levels": "1",
+    "roof:shape": "flat"
+  }
+},
+{
+  "type": "way",
+  "id": 1349264701,
+  "center": {
+    "lat": 50.0036476,
+    "lon": 36.2335929
+  },
+  "tags": {
+    "building": "retail",
+    "building:levels": "1",
+    "roof:shape": "hipped"
+  }
+},
+{
+  "type": "way",
+  "id": 1350896882,
+  "center": {
+    "lat": 50.0042555,
+    "lon": 36.2252724
+  },
+  "tags": {
+    "building": "roof",
+    "layer": "1"
+  }
+},
+{
+  "type": "way",
+  "id": 1350896884,
+  "center": {
+    "lat": 50.0042418,
+    "lon": 36.2259102
+  },
+  "tags": {
+    "building": "roof",
+    "layer": "1",
+    "roof:colour": "#2c3437",
+    "roof:shape": "hipped"
+  }
+},
+{
+  "type": "way",
+  "id": 1350896885,
+  "center": {
+    "lat": 50.0041583,
+    "lon": 36.2261625
+  },
+  "tags": {
+    "building": "roof",
+    "layer": "1"
+  }
+},
+{
+  "type": "way",
+  "id": 1350896920,
+  "center": {
+    "lat": 50.0039738,
+    "lon": 36.2258415
+  },
+  "tags": {
+    "building": "roof",
+    "layer": "1"
+  }
+},
+{
+  "type": "way",
+  "id": 1350896921,
+  "center": {
+    "lat": 50.0040442,
+    "lon": 36.2262329
+  },
+  "tags": {
+    "building": "roof",
+    "layer": "1"
+  }
+},
+{
+  "type": "way",
+  "id": 1350896935,
+  "center": {
+    "lat": 50.0037356,
+    "lon": 36.2255113
+  },
+  "tags": {
+    "building": "roof",
+    "layer": "1"
+  }
+},
+{
+  "type": "way",
+  "id": 1350896979,
+  "center": {
+    "lat": 50.0036971,
+    "lon": 36.2257831
+  },
+  "tags": {
+    "building": "roof",
+    "layer": "1"
+  }
+},
+{
+  "type": "way",
+  "id": 1350907043,
+  "center": {
+    "lat": 50.0035389,
+    "lon": 36.2257391
+  },
+  "tags": {
+    "building": "civic",
+    "building:colour": "#a4877f",
+    "building:levels": "1",
+    "name": "Мари і капібари",
+    "name:en": "Maras and capybaras",
+    "name:ru": "Мары и капибары",
+    "name:uk": "Мари і капібари",
+    "roof:colour": "#c5cdc6",
+    "roof:shape": "flat"
+  }
+},
+{
+  "type": "way",
+  "id": 1350907044,
+  "center": {
+    "lat": 50.0032924,
+    "lon": 36.2250282
+  },
+  "tags": {
+    "building": "civic",
+    "building:colour": "#d6b66f",
+    "building:levels": "2",
+    "name": "Ігрунка звичайна, Капібара, Капуцин бурий та ін.",
+    "name:en": "Common toy, capybara, brown capuchin, etc.",
+    "name:ru": "Игрунка обычная, Капибара, Капуцин бурый и др.",
+    "name:uk": "Ігрунка звичайна, Капібара, Капуцин бурий та ін.",
+    "roof:colour": "#c2c0b1",
+    "roof:shape": "flat"
+  }
+},
+{
+  "type": "way",
+  "id": 1350907045,
+  "center": {
+    "lat": 50.0034790,
+    "lon": 36.2253258
+  },
+  "tags": {
+    "building": "civic",
+    "building:colour": "#c19a74",
+    "building:levels": "1",
+    "roof:colour": "#5f6048",
+    "roof:shape": "flat"
+  }
+},
+{
+  "type": "way",
+  "id": 1350907047,
+  "center": {
+    "lat": 50.0030041,
+    "lon": 36.2252218
+  },
+  "tags": {
+    "building": "civic",
+    "building:levels": "1",
+    "name": "Алігатор міссісіпський",
+    "roof:colour": "#9e9076",
+    "roof:levels": "0",
+    "roof:shape": "hipped"
+  }
+},
+{
+  "type": "way",
+  "id": 1350907060,
+  "center": {
+    "lat": 50.0033168,
+    "lon": 36.2265869
+  },
+  "tags": {
+    "building": "civic",
+    "building:colour": "#78733d",
+    "building:levels": "1",
+    "name": "Ара, фламінго рожевий, лебідь",
+    "name:en": "Macaw, pink flamingo, swan",
+    "name:uk": "Ара, фламінго рожевий, лебідь",
+    "roof:colour": "#bdc3b9",
+    "roof:shape": "flat"
+  }
+},
+{
+  "type": "way",
+  "id": 1353976719,
+  "center": {
+    "lat": 50.0053749,
+    "lon": 36.2332380
+  },
+  "tags": {
+    "addr:housenumber": "7",
+    "addr:street": "майдан Свободи",
+    "building": "hotel",
+    "building:levels": "8",
+    "name": "Пам'ятка архітектури: Готель «Інтернаціонал» (нині готель «Харків», 1932—1935)",
+    "name:en": "Architectural monument: Hotel \"International\" (now Hotel \"Kharkiv\", 1932-1935)",
+    "name:uk": "Пам'ятка архітектури: Готель «Інтернаціонал» (нині готель «Харків», 1932—1935)",
+    "roof:levels": "0",
+    "roof:shape": "many",
+    "wheelchair": "limited"
+  }
+},
+{
+  "type": "way",
+  "id": 1459557794,
+  "center": {
+    "lat": 50.0064175,
+    "lon": 36.2250710
+  },
+  "tags": {
+    "building": "yes",
+    "name": "Кисет",
+    "shop": "kiosk"
+  }
+},
+{
+  "type": "way",
+  "id": 1462326868,
+  "center": {
+    "lat": 50.0054799,
+    "lon": 36.2339717
+  },
+  "tags": {
+    "building": "yes"
+  }
+},
+{
+  "type": "way",
+  "id": 1595105726,
+  "center": {
+    "lat": 50.0056886,
+    "lon": 36.2307678
+  },
+  "tags": {
+    "amenity": "shelter",
+    "bench": "yes",
+    "bin": "yes",
+    "building": "yes",
+    "lit": "yes",
+    "shelter_type": "public_transport"
+  }
+}
+
+  ]
+}

@@ -1,0 +1,50 @@
+# Unity
+[Ll]ibrary/
+[Tt]emp/
+[Oo]bj/
+[Bb]uild/
+[Bb]uilds/
+[Ll]ogs/
+[Uu]ser[Ss]ettings/
+[Mm]emoryCaptures/
+[Rr]ecordings/
+
+# IDE
+.vs/
+.idea/
+.vscode/
+*.user
+*.userprefs
+*.suo
+*.pidb
+*.booproj
+*.svd
+*.pdb
+*.mdb
+*.opendb
+*.VC.db
+
+# Unity generated
+sysinfo.txt
+*.unityproj
+*.sln
+*.csproj
+*.userprefs
+crashlytics-build.properties
+Assets/AssetStoreTools*
+Assets/StreamingAssets/aa.meta
+Assets/StreamingAssets/aa/*
+
+# But keep the hand-written test projects
+!Tools/SimTests/SimTests.csproj
+!Tools/UnityCompileCheck/UnityCompileCheck.csproj
+
+# dotnet
+Tools/**/bin/
+Tools/**/obj/
+**/TestResults/
+
+# OS
+.DS_Store
+Thumbs.db
+desktop.ini

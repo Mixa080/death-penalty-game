@@ -1,0 +1,4706 @@
+{
+  "version": 0.6,
+  "generator": "Overpass API via overpass-rust v.0.5.0",
+  "osm3s": {
+    "timestamp_osm_base": "2026-12-31T11:51:36Z",
+    "copyright": "The data included in this document is from www.openstreetmap.org. The data is made available under ODbL."
+  },
+  "elements": [
+
+{
+  "type": "node",
+  "id": 267309438,
+  "lat": 50.0042412,
+  "lon": 36.2344273,
+  "tags": {
+    "colour": "blue",
+    "name": "Університет",
+    "name:de": "Universität",
+    "name:en": "University",
+    "name:ru": "Университет",
+    "name:uk": "Університет",
+    "operator": "КП «Харківський метрополітен»",
+    "public_transport": "station",
+    "railway": "station",
+    "start_date": "1984",
+    "station": "subway",
+    "subway": "yes",
+    "transport": "subway",
+    "wikidata": "Q1982189",
+    "wikipedia": "uk:Університет (станція метро, Харків)"
+  }
+},
+{
+  "type": "node",
+  "id": 267466050,
+  "lat": 50.0048116,
+  "lon": 36.2322799,
+  "tags": {
+    "name": "Держпром",
+    "name:de": "Derschprom",
+    "name:en": "Derzhprom",
+    "name:es": "Derzhprom",
+    "name:pl": "Derżprom",
+    "name:ru": "Госпром",
+    "name:uk": "Держпром",
+    "operator": "КП «Харківський метрополітен»",
+    "public_transport": "station",
+    "railway": "station",
+    "start_date": "1995",
+    "station": "subway",
+    "subway": "yes",
+    "transport": "subway",
+    "wikidata": "Q1984072",
+    "wikipedia": "uk:Держпром (станція метро)"
+  }
+},
+{
+  "type": "node",
+  "id": 628210794,
+  "lat": 50.0039141,
+  "lon": 36.2337005,
+  "tags": {
+    "name": "Університет",
+    "name:en": "Unіversytet",
+    "name:ru": "Университет",
+    "name:uk": "Університет",
+    "operator": "КП «Харківський метрополітен»",
+    "railway": "subway_entrance",
+    "ref": "4",
+    "wheelchair": "no"
+  }
+},
+{
+  "type": "node",
+  "id": 628210795,
+  "lat": 50.0040787,
+  "lon": 36.2324812,
+  "tags": {
+    "name": "Університет",
+    "name:en": "Unіversytet",
+    "name:ru": "Университет",
+    "name:uk": "Університет",
+    "natural": "hot_spring",
+    "operator": "КП «Харківський метрополітен»",
+    "railway": "subway_entrance",
+    "ref": "5",
+    "wheelchair": "no"
+  }
+},
+{
+  "type": "node",
+  "id": 1014333561,
+  "lat": 50.0033309,
+  "lon": 36.2343792,
+  "tags": {
+    "amenity": "fast_food",
+    "name": "Каша маслом",
+    "name:uk": "Каша маслом"
+  }
+},
+{
+  "type": "node",
+  "id": 1340976179,
+  "lat": 50.0045329,
+  "lon": 36.2277939,
+  "tags": {
+    "artwork_type": "statue",
+    "description": "Пам'ятник засновнику Харківського Університету (нині ХНУ ім. В. Н. Каразіна)",
+    "historic": "memorial",
+    "name": "Пам'ятник Василеві Каразіну",
+    "name:en": "Vasily Karazin",
+    "name:ru": "Каразин Василий Назарович",
+    "name:uk": "Пам'ятник Василеві Каразіну",
+    "tourism": "artwork",
+    "wheelchair": "limited",
+    "wikidata": "Q4343191",
+    "wikipedia": "uk:Пам'ятник Василю Каразіну"
+  }
+},
+{
+  "type": "node",
+  "id": 1415247116,
+  "lat": 50.0051424,
+  "lon": 36.2269311,
+  "tags": {
+    "artwork_type": "statue",
+    "historic": "memorial",
+    "name": "Пам'ятник студбатівцям",
+    "name:en": "Studbativtsiam",
+    "name:ru": "Памятник студбатовцам",
+    "name:uk": "Пам'ятник студбатівцям",
+    "tourism": "artwork",
+    "wikidata": "Q4343607",
+    "wikipedia": "uk:Пам'ятник харківським студбатівцям",
+    "year_of_construction": "1999"
+  }
+},
+{
+  "type": "node",
+  "id": 1505094684,
+  "lat": 50.0042767,
+  "lon": 36.2280368,
+  "tags": {
+    "amenity": "atm",
+    "brand": "UkrSibbank",
+    "brand:en": "UkrSibbank",
+    "brand:uk": "УкрСиббанк",
+    "brand:wikidata": "Q1976290",
+    "brand:wikipedia": "uk:Ukrsibbank BNP Paribas Group",
+    "contact:email": "info@ukrsibbank.com",
+    "contact:phone": "+380 44 590 0675;+380 44 590 0690",
+    "contact:website": "http://www.ukrsibbank.com/",
+    "name": "УкрСиббанк",
+    "name:en": "UkrSibbank",
+    "name:uk": "УкрСиббанк",
+    "opening_hours": "Mo-Fr 08:00-20:00",
+    "operator": "UkrSibbank",
+    "operator:wikidata": "Q1976290",
+    "operator:wikipedia": "uk:Ukrsibbank BNP Paribas Group",
+    "phone:UA": "0 800 505 800"
+  }
+},
+{
+  "type": "node",
+  "id": 1812168549,
+  "lat": 50.0038570,
+  "lon": 36.2280620,
+  "tags": {
+    "amenity": "bicycle_parking",
+    "name": "ХНУ ім. Каразіна",
+    "name:uk": "ХНУ ім. Каразіна",
+    "note": "ХНУ им. Каразина"
+  }
+},
+{
+  "type": "node",
+  "id": 1932935057,
+  "lat": 50.0034598,
+  "lon": 36.2334941,
+  "tags": {
+    "name": "Турагентство Альбатрос",
+    "name:uk": "Турагентство Альбатрос",
+    "office": "travel_agent",
+    "shop": "travel_agency"
+  }
+},
+{
+  "type": "node",
+  "id": 2140504264,
+  "lat": 50.0056278,
+  "lon": 36.2313784,
+  "tags": {
+    "bench": "yes",
+    "bin": "yes",
+    "bus": "yes",
+    "highway": "bus_stop",
+    "name": "Станція метро  \"Держпром\"",
+    "name:en": "\"Derzhprom\" metro station",
+    "name:ru": "Станция метро \"Госпром\"",
+    "name:uk": "Станція метро  \"Держпром\"",
+    "public_transport": "platform",
+    "shelter": "yes"
+  }
+},
+{
+  "type": "node",
+  "id": 2140504265,
+  "lat": 50.0055561,
+  "lon": 36.2312117,
+  "tags": {
+    "bus": "yes",
+    "name": "Станція метро  \"Держпром\"",
+    "name:uk": "Станція метро  \"Держпром\"",
+    "public_transport": "stop_position"
+  }
+},
+{
+  "type": "node",
+  "id": 3228299373,
+  "lat": 50.0062906,
+  "lon": 36.2342816,
+  "tags": {
+    "brand": "Bosch",
+    "brand:wikidata": "Q234021",
+    "name": "Bosch",
+    "name:uk": "Bosch & Siemens",
+    "opening_hours": "Mo-Sa 10:00-19:00",
+    "phone": "+380 57 766 0932",
+    "shop": "electronics",
+    "website": "https://bs-partner.com.ua/"
+  }
+},
+{
+  "type": "node",
+  "id": 3865729762,
+  "lat": 50.0060318,
+  "lon": 36.2311886,
+  "tags": {
+    "name": "Держпром",
+    "name:en": "Derzhprom",
+    "name:uk": "Держпром",
+    "operator": "КП «Харківський метрополітен»",
+    "railway": "subway_entrance",
+    "ref": "1"
+  }
+},
+{
+  "type": "node",
+  "id": 4003158472,
+  "lat": 50.0047456,
+  "lon": 36.2264807,
+  "tags": {
+    "addr:city": "Харьков",
+    "addr:housenumber": "4",
+    "addr:place": "Свободи майдан",
+    "name": "ЄрміловЦентр",
+    "name:en": "YermilovCenter",
+    "name:ru": "Ермилов центр",
+    "name:uk": "ЄрміловЦентр",
+    "opening_hours": "12:00 - 20:00",
+    "shop": "art",
+    "website": "http://yermilovcentre.org/",
+    "wheelchair": "no"
+  }
+},
+{
+  "type": "node",
+  "id": 4062518041,
+  "lat": 50.0054420,
+  "lon": 36.2260124,
+  "tags": {
+    "amenity": "post_office",
+    "name": "Укрпошта 61022",
+    "operator": "Укрпошта",
+    "operator:en": "Ukrposhta",
+    "operator:ru": "Укрпошта",
+    "operator:uk": "Укрпошта",
+    "operator:wikidata": "Q2470783",
+    "wheelchair": "no"
+  }
+},
+{
+  "type": "node",
+  "id": 4119071695,
+  "lat": 50.0040838,
+  "lon": 36.2322393,
+  "tags": {
+    "brand": "Кулиничі",
+    "brand:wikidata": "Q117003960",
+    "internet_access": "wlan",
+    "name": "Кулиничі",
+    "name:en": "Kulinichi",
+    "name:ru": "Кулиничи",
+    "name:uk": "Кулиничі",
+    "opening_hours": "Mo-Su 07:00-22:00",
+    "shop": "bakery",
+    "wheelchair": "yes"
+  }
+},
+{
+  "type": "node",
+  "id": 4407684793,
+  "lat": 50.0066045,
+  "lon": 36.2270577,
+  "tags": {
+    "addr:housenumber": "5",
+    "addr:street": "майдан Свободи",
+    "government": "pension_fund",
+    "name": "Новобаварський відділ Пенсійного фонду України",
+    "name:ru": "Пенсионный фонд Новобаварского района",
+    "name:uk": "Новобаварський відділ Пенсійного фонду України",
+    "office": "government"
+  }
+},
+{
+  "type": "node",
+  "id": 4485657089,
+  "lat": 50.0051691,
+  "lon": 36.2330699,
+  "tags": {
+    "amenity": "restaurant",
+    "name": "Славутич Шато",
+    "name:uk": "Славутич Шато",
+    "wheelchair": "no"
+  }
+},
+{
+  "type": "node",
+  "id": 4545693465,
+  "lat": 50.0043971,
+  "lon": 36.2282204,
+  "tags": {
+    "artwork_type": "bust",
+    "description": "Пам'ятник лауреату Нобелівської премії з фізіології та медицини за 1908 рік.",
+    "historic": "memorial",
+    "name": "Пам'ятник Іллі Мечникову",
+    "name:en": "Monument to Ilya Mechnikov",
+    "name:ru": "Илья Мечников",
+    "name:uk": "Пам'ятник Іллі Мечникову",
+    "tourism": "artwork"
+  }
+},
+{
+  "type": "node",
+  "id": 4545693466,
+  "lat": 50.0043724,
+  "lon": 36.2282089,
+  "tags": {
+    "artwork_type": "bust",
+    "description": "Пам'ятник лауреату Нобелівської премії з фізики за 1962 рік.",
+    "historic": "memorial",
+    "name": "Пам'ятник Левові Ландау",
+    "name:en": "Monument to Lev Landau",
+    "name:ru": "Лев Ландау",
+    "name:uk": "Пам'ятник Левові Ландау",
+    "tourism": "artwork"
+  }
+},
+{
+  "type": "node",
+  "id": 4545693467,
+  "lat": 50.0043477,
+  "lon": 36.2281993,
+  "tags": {
+    "artwork_type": "bust",
+    "description": "Пам'ятник лауреату Нобелівської премії з економіки за 1971 рік.",
+    "historic": "memorial",
+    "name": "Пам'ятник Саймону Смітові Кузнецю",
+    "name:en": "Monument to Simon Smith Kuznets",
+    "name:ru": "Саймон Смит Кузнец",
+    "name:uk": "Пам'ятник Саймону Смітові Кузнецю",
+    "tourism": "artwork"
+  }
+},
+{
+  "type": "node",
+  "id": 4627842289,
+  "lat": 50.0065952,
+  "lon": 36.2318558,
+  "tags": {
+    "name": "LandauCentre Музей науки",
+    "name:uk": "LandauCentre Музей науки",
+    "opening_hours": "Tu-Su 10:00-22:00",
+    "tourism": "museum",
+    "website": "http://landaucentre.org/"
+  }
+},
+{
+  "type": "node",
+  "id": 4816193560,
+  "lat": 50.0042959,
+  "lon": 36.2279266,
+  "tags": {
+    "amenity": "bank",
+    "atm": "yes",
+    "brand": "UkrSibbank",
+    "brand:en": "UkrSibbank",
+    "brand:uk": "УкрСиббанк",
+    "brand:wikidata": "Q1976290",
+    "brand:wikipedia": "uk:Ukrsibbank BNP Paribas Group",
+    "name": "UkrSibbank",
+    "name:en": "UkrSibbank",
+    "name:uk": "УкрСиббанк"
+  }
+},
+{
+  "type": "node",
+  "id": 5020135014,
+  "lat": 50.0036373,
+  "lon": 36.2332983,
+  "tags": {
+    "amenity": "pub",
+    "description": "Бывший паб Patrick",
+    "name": "PanPark",
+    "name:en": "PanPark"
+  }
+},
+{
+  "type": "node",
+  "id": 5108011822,
+  "lat": 50.0060594,
+  "lon": 36.2343510,
+  "tags": {
+    "check_date": "2026-02-22",
+    "email": "info@fortis.kharkov.ua",
+    "leisure": "fitness_centre",
+    "name": "Фортiс",
+    "name:en": "FORTIS",
+    "name:uk": "Фортiс",
+    "phone": "+380 57 766 0651",
+    "website": "https://fortis.kharkov.ua/"
+  }
+},
+{
+  "type": "node",
+  "id": 5188281540,
+  "lat": 50.0052612,
+  "lon": 36.2322634,
+  "tags": {
+    "amenity": "cafe",
+    "brand": "Aroma Kava",
+    "brand:wikidata": "Q102175745",
+    "cuisine": "coffee_shop",
+    "name": "Aroma Kava",
+    "name:en": "Aroma Kava",
+    "name:ru": "Арома Кава",
+    "name:uk": "Арома Кава",
+    "opening_hours": "24/7",
+    "takeaway": "yes"
+  }
+},
+{
+  "type": "node",
+  "id": 5188381859,
+  "lat": 50.0064318,
+  "lon": 36.2336233,
+  "tags": {
+    "amenity": "restaurant",
+    "name": "Континент",
+    "name:uk": "Континент",
+    "wheelchair": "limited"
+  }
+},
+{
+  "type": "node",
+  "id": 5188381939,
+  "lat": 50.0061659,
+  "lon": 36.2344350,
+  "tags": {
+    "amenity": "atm",
+    "brand": "ПриватБанк",
+    "brand:en": "PrivatBank",
+    "brand:uk": "ПриватБанк",
+    "brand:wikidata": "Q1515015",
+    "brand:wikipedia": "uk:ПриватБанк",
+    "contact:phone": "3700",
+    "currency:UAH": "yes",
+    "name": "ПриватБанк",
+    "name:en": "PrivatBank",
+    "name:ru": "ПриватБанк",
+    "name:uk": "ПриватБанк",
+    "network": "ПриватБанк",
+    "operator": "ПриватБанк",
+    "operator:en": "PrivatBank",
+    "operator:ru": "ПриватБанк",
+    "operator:uk": "ПриватБанк",
+    "operator:wikidata": "Q1515015",
+    "operator:wikipedia": "uk:ПриватБанк"
+  }
+},
+{
+  "type": "node",
+  "id": 5521982143,
+  "lat": 50.0044098,
+  "lon": 36.2276533,
+  "tags": {
+    "amenity": "atm",
+    "brand": "UGB",
+    "brand:en": "UGB",
+    "brand:uk": "Укргазбанк",
+    "brand:wikidata": "Q4470692",
+    "brand:wikipedia": "uk:Укргазбанк",
+    "contact:email": "info@ukrsibbank.com",
+    "contact:phone": "+380 44 590 0675;+380 44 590 0690",
+    "contact:website": "http://www.ukrsibbank.com/",
+    "name": "Укргазбанк",
+    "name:en": "Ukrgasbank",
+    "name:uk": "Укргазбанк",
+    "opening_hours": "Mo-Su 08:00-20:00",
+    "operator": "UGB",
+    "operator:wikidata": "Q4470692",
+    "operator:wikipedia": "uk:Укргазбанк",
+    "phone:UA": "0 800 505 800"
+  }
+},
+{
+  "type": "node",
+  "id": 5596705819,
+  "lat": 50.0055728,
+  "lon": 36.2265422,
+  "tags": {
+    "name": "Холодногірський відділ Пенсійного фонду України",
+    "name:ru": "Отделение пенсионного фонда по Холодногорскому району",
+    "name:uk": "Холодногірський відділ Пенсійного фонду України",
+    "office": "government"
+  }
+},
+{
+  "type": "node",
+  "id": 5839381685,
+  "lat": 50.0067840,
+  "lon": 36.2343286,
+  "tags": {
+    "description": "Пам'ятник видатній актрисі театру та кіно, Почесному громадянину міста Харкова Людмилі Гурченко. Скульптор Катиб Мамедов.",
+    "historic": "memorial",
+    "inscription": "Людмила Гурченко",
+    "material": "metal",
+    "memorial": "statue",
+    "name": "Пам'ятник Людмилі Гурченко",
+    "name:en": "Monument to Lyudmila Gurchenko",
+    "name:ru": "Памятник Людмиле Гурченко",
+    "name:uk": "Пам'ятник Людмилі Гурченко",
+    "start_date": "2018-07-19"
+  }
+},
+{
+  "type": "node",
+  "id": 6410245472,
+  "lat": 50.0040818,
+  "lon": 36.2319942,
+  "tags": {
+    "historic": "memorial",
+    "memorial": "stone",
+    "name": "На честь проголошення суверенітету України",
+    "name:en": "A memorial sign in honor of the declaration of Ukraine's sovereignty",
+    "name:ru": "В честь провозглашения суверенитета Украины",
+    "name:uk": "На честь проголошення суверенітету України"
+  }
+},
+{
+  "type": "node",
+  "id": 6856229063,
+  "lat": 50.0050483,
+  "lon": 36.2276934,
+  "tags": {
+    "name": "Fgh",
+    "name:uk": "Fgh",
+    "telecom": "exchange"
+  }
+},
+{
+  "type": "node",
+  "id": 7083843744,
+  "lat": 50.0058607,
+  "lon": 36.2308292,
+  "tags": {
+    "bus": "yes",
+    "name": "Станція метро  \"Держпром\"",
+    "name:uk": "Станція метро  \"Держпром\"",
+    "public_transport": "stop_position"
+  }
+},
+{
+  "type": "node",
+  "id": 8196324512,
+  "lat": 50.0038063,
+  "lon": 36.2296926,
+  "tags": {
+    "description": "Встановлено 13 листопада 2017 року. Відкрито 17 листопада 2017 року. Скульптор Олександр Рідний.",
+    "historic": "memorial",
+    "memorial": "statue",
+    "name": "Пам'ятник Петру Гулак-Артемовському",
+    "name:en": "Monument to Petro Hulak-Artemovskyy",
+    "name:ru": "Пётр Гулак-Артемовский",
+    "name:uk": "Пам'ятник Петру Гулак-Артемовському"
+  }
+},
+{
+  "type": "node",
+  "id": 8224311268,
+  "lat": 50.0034830,
+  "lon": 36.2328110,
+  "tags": {
+    "artist_name": "Олександр Рідний та Ганна Іванова",
+    "artwork_type": "sculpture",
+    "material": "bronze",
+    "name": "Скульптура «Рецепт від академіка Вернадського»",
+    "name:en": "Sculpture \"Recipe from Academician Vernadskyi\"",
+    "name:ru": "Рецепт от академика Вернадского",
+    "name:uk": "Скульптура «Рецепт від академіка Вернадського»",
+    "tourism": "artwork"
+  }
+},
+{
+  "type": "node",
+  "id": 8224311269,
+  "lat": 50.0040058,
+  "lon": 36.2322096,
+  "tags": {
+    "name": "Kits office",
+    "name:uk": "Kits office",
+    "opening_hours": "Mo-Su 07:30-22:30",
+    "operator": "Kits office",
+    "shop": "stationery"
+  }
+},
+{
+  "type": "node",
+  "id": 8224311270,
+  "lat": 50.0039504,
+  "lon": 36.2323283,
+  "tags": {
+    "brand": "lifecell",
+    "brand:wikidata": "Q1936895",
+    "brand:wikipedia": "uk:Lifecell",
+    "name": "lifecell",
+    "name:uk": "Lifecell",
+    "shop": "mobile_phone"
+  }
+},
+{
+  "type": "node",
+  "id": 8242338555,
+  "lat": 50.0040898,
+  "lon": 36.2306133,
+  "tags": {
+    "historic": "memorial",
+    "memorial": "sculpture",
+    "name": "Копія мозаїки з Менади (Мозаїка з дівчинкою-циганкою)",
+    "name:en": "Copy of the mosaic from Maenad (Mosaic with a Gypsy Girl)",
+    "name:uk": "Копія мозаїки з Менади (Мозаїка з дівчинкою-циганкою)"
+  }
+},
+{
+  "type": "node",
+  "id": 8254989891,
+  "lat": 50.0043682,
+  "lon": 36.2248633,
+  "tags": {
+    "access": "no",
+    "barrier": "gate",
+    "bicycle": "no",
+    "foot": "yes",
+    "horse": "no",
+    "material": "metal",
+    "motor_vehicle": "no",
+    "name": "Північний вхід",
+    "name:en": "North entrance",
+    "name:ru": "Северный вход",
+    "name:uk": "Північний вхід",
+    "opening_hours": "Tu-Su 09:00-17:00",
+    "wheelchair": "yes"
+  }
+},
+{
+  "type": "node",
+  "id": 8256955932,
+  "lat": 50.0030023,
+  "lon": 36.2320646,
+  "tags": {
+    "artwork_type": "sculpture",
+    "name": "Скульптура \"Ностальгія Марка Бернеса\"",
+    "name:en": "Sculpture \"Nostalgia by Mark Bernes\"",
+    "name:ru": "Ностальгия Марка Бернеса",
+    "name:uk": "Скульптура \"Ностальгія Марка Бернеса\"",
+    "tourism": "artwork"
+  }
+},
+{
+  "type": "node",
+  "id": 8296876306,
+  "lat": 50.0050182,
+  "lon": 36.2341582,
+  "tags": {
+    "amenity": "cafe",
+    "name": "Франик",
+    "name:uk": "Франик",
+    "opening_hours": "Mo-Su 08:00-23:00",
+    "outdoor_seating": "yes"
+  }
+},
+{
+  "type": "node",
+  "id": 11554086032,
+  "lat": 50.0055286,
+  "lon": 36.2245810,
+  "tags": {
+    "addr:housenumber": "1",
+    "addr:postcode": "61000",
+    "addr:street": "проспект Незалежності",
+    "air_conditioning": "yes",
+    "amenity": "cafe",
+    "check_date": "2025-07-16",
+    "cuisine": "coffee_shop",
+    "internet_access": "wlan",
+    "internet_access:fee": "customers",
+    "level": "1",
+    "name": "Pakufuda",
+    "name:uk": "Пакуфуда",
+    "opening_hours": "Mo-Su 09:00-20:00",
+    "outdoor_seating": "yes",
+    "payment:cash": "yes",
+    "payment:mastercard": "yes",
+    "payment:visa": "yes",
+    "takeaway": "yes",
+    "toilets": "yes",
+    "website": "https://pakufuda.com/"
+  }
+},
+{
+  "type": "node",
+  "id": 11668938632,
+  "lat": 50.0042070,
+  "lon": 36.2344326,
+  "tags": {
+    "name": "Університет",
+    "name:de": "Universität",
+    "name:en": "University",
+    "name:ru": "Университет",
+    "name:uk": "Університет",
+    "public_transport": "stop_position",
+    "railway": "stop",
+    "subway": "yes"
+  }
+},
+{
+  "type": "node",
+  "id": 11668938633,
+  "lat": 50.0042783,
+  "lon": 36.2344033,
+  "tags": {
+    "name": "Університет",
+    "name:de": "Universität",
+    "name:en": "University",
+    "name:ru": "Университет",
+    "name:uk": "Університет",
+    "public_transport": "stop_position",
+    "railway": "stop",
+    "subway": "yes"
+  }
+},
+{
+  "type": "node",
+  "id": 12083770969,
+  "lat": 50.0056030,
+  "lon": 36.2327543,
+  "tags": {
+    "amenity": "restaurant",
+    "name": "Jord"
+  }
+},
+{
+  "type": "node",
+  "id": 12216129404,
+  "lat": 50.0051986,
+  "lon": 36.2300152,
+  "tags": {
+    "name": "Пам'ятник 140-річчю Харківводоканалу",
+    "name:en": "Monument to the 140th anniversary of the Kharkiv sewage services",
+    "name:ru": "140-летию Харьковводоканала",
+    "name:uk": "Пам'ятник 140-річчю Харківводоканалу",
+    "tourism": "attraction"
+  }
+},
+{
+  "type": "node",
+  "id": 12498018076,
+  "lat": 50.0041870,
+  "lon": 36.2250277,
+  "tags": {
+    "artwork_type": "sculpture",
+    "name": "Скульптура \"Орангутан\"",
+    "name:en": "Sculpture \"Orangutan\"",
+    "name:uk": "Скульптура \"Орангутан\"",
+    "tourism": "artwork"
+  }
+},
+{
+  "type": "node",
+  "id": 12498018158,
+  "lat": 50.0038006,
+  "lon": 36.2251211,
+  "tags": {
+    "artwork_type": "sculpture",
+    "name": "Скульптура \"Мавпи\"",
+    "name:en": "Sculpture \"Monkeys\"",
+    "name:uk": "Скульптура \"Мавпи\"",
+    "tourism": "artwork"
+  }
+},
+{
+  "type": "node",
+  "id": 12498018159,
+  "lat": 50.0037066,
+  "lon": 36.2253880,
+  "tags": {
+    "artwork_type": "sculpture",
+    "name": "Скульптура \"Мавпа на бамбуці\"",
+    "name:en": "Sculpture \"Monkey on bamboo\"",
+    "name:uk": "Скульптура \"Мавпа на бамбуці\"",
+    "tourism": "artwork"
+  }
+},
+{
+  "type": "node",
+  "id": 12498103718,
+  "lat": 50.0036145,
+  "lon": 36.2271302,
+  "tags": {
+    "artwork_type": "sculpture",
+    "name": "Скульптура \"Золотий пінгвін і пінгвеня\"",
+    "name:uk": "Золотий пінгвін і пінгвеня",
+    "tourism": "artwork"
+  }
+},
+{
+  "type": "node",
+  "id": 12498104238,
+  "lat": 50.0034938,
+  "lon": 36.2245037,
+  "tags": {
+    "artwork_type": "sculpture",
+    "name": "Скульптура \"Кенгуру\"",
+    "name:en": "Sculpture \"Kangaroo\"",
+    "name:uk": "Скульптура \"Кенгуру\"",
+    "tourism": "artwork"
+  }
+},
+{
+  "type": "node",
+  "id": 12500721484,
+  "lat": 50.0035468,
+  "lon": 36.2269553,
+  "tags": {
+    "artwork_type": "sculpture",
+    "name": "Скульптура \"Білий ведмідь і ведмежа\"",
+    "tourism": "artwork"
+  }
+},
+{
+  "type": "node",
+  "id": 12885926128,
+  "lat": 50.0036255,
+  "lon": 36.2332071,
+  "tags": {
+    "amenity": "restaurant",
+    "cuisine": "pizza",
+    "name": "Pizza Bella",
+    "name:en": "Pizza Bella"
+  }
+},
+{
+  "type": "node",
+  "id": 13167973088,
+  "lat": 50.0058908,
+  "lon": 36.2310283,
+  "tags": {
+    "bench": "no",
+    "bin": "yes",
+    "bus": "yes",
+    "highway": "bus_stop",
+    "name": "Станція метро  \"Держпром\"",
+    "name:en": "\"Derzhprom\" metro station",
+    "name:ru": "Станция метро \"Госпром\"",
+    "name:uk": "Станція метро  \"Держпром\"",
+    "public_transport": "platform",
+    "shelter": "no"
+  }
+},
+{
+  "type": "node",
+  "id": 13167973089,
+  "lat": 50.0060401,
+  "lon": 36.2308199,
+  "tags": {
+    "bench": "yes",
+    "bin": "yes",
+    "bus": "yes",
+    "highway": "bus_stop",
+    "name": "Станція метро  \"Держпром\"",
+    "name:en": "\"Derzhprom\" metro station",
+    "name:ru": "Станция метро \"Госпром\"",
+    "name:uk": "Станція метро  \"Держпром\"",
+    "public_transport": "platform",
+    "shelter": "yes"
+  }
+},
+{
+  "type": "node",
+  "id": 13167973092,
+  "lat": 50.0056751,
+  "lon": 36.2307991,
+  "tags": {
+    "bench": "yes",
+    "bin": "yes",
+    "bus": "yes",
+    "highway": "bus_stop",
+    "name": "Станція метро  \"Держпром\"",
+    "name:en": "\"Derzhprom\" metro station",
+    "name:ru": "Станция метро \"Госпром\"",
+    "name:uk": "Станція метро  \"Держпром\"",
+    "public_transport": "platform",
+    "shelter": "yes"
+  }
+},
+{
+  "type": "node",
+  "id": 13167973094,
+  "lat": 50.0062537,
+  "lon": 36.2329237,
+  "tags": {
+    "bench": "yes",
+    "bin": "yes",
+    "highway": "bus_stop",
+    "name": "Станція метро \"Держпром\" (висадка)",
+    "name:en": "\"Derzhprom\" metro station (get off)",
+    "name:ru": "Станция метро \"Госпром\" (высадка)",
+    "name:uk": "Станція метро \"Держпром\" (висадка)",
+    "public_transport": "platform",
+    "shelter": "yes",
+    "trolleybus": "yes"
+  }
+},
+{
+  "type": "node",
+  "id": 13297248019,
+  "lat": 50.0042775,
+  "lon": 36.2273061,
+  "tags": {
+    "leisure": "fitness_centre",
+    "name": "UniverGym",
+    "phone": "+380 (98) 103-01-01",
+    "website": "https://www.instagram.com/univer.gym"
+  }
+},
+{
+  "type": "node",
+  "id": 13297248063,
+  "lat": 50.0034579,
+  "lon": 36.2339104,
+  "tags": {
+    "addr:housenumber": "37/1",
+    "addr:street": "Сумська вулиця",
+    "amenity": "dancing_school",
+    "education": "dancing_school",
+    "name": "LITVINOVA DANCE"
+  }
+},
+{
+  "type": "node",
+  "id": 13297248064,
+  "lat": 50.0031748,
+  "lon": 36.2338279,
+  "tags": {
+    "leisure": "fitness_centre",
+    "name": "Зоряний"
+  }
+},
+{
+  "type": "node",
+  "id": 13386501530,
+  "lat": 50.0032169,
+  "lon": 36.2257853,
+  "tags": {
+    "name": "Південна Америка",
+    "name:en": "South America",
+    "name:ru": "Южная Америка",
+    "name:uk": "Південна Америка",
+    "tourism": "zoo",
+    "zoo": "thematic_area"
+  }
+},
+{
+  "type": "node",
+  "id": 13386501531,
+  "lat": 50.0039908,
+  "lon": 36.2256738,
+  "tags": {
+    "name": "Планета мавп",
+    "name:en": "Planet of the Apes",
+    "name:ru": "Планета обезьян",
+    "name:uk": "Планета мавп",
+    "tourism": "zoo",
+    "zoo": "thematic_area"
+  }
+},
+{
+  "type": "node",
+  "id": 13410542179,
+  "lat": 50.0067500,
+  "lon": 36.2270024,
+  "tags": {
+    "addr:street": "майдан Свободи",
+    "amenity": "studio",
+    "name": "Філія \"Національної суспільної телерадіокомпанії України\" \"Харківська регіональна дирекція\"",
+    "name:uk": "Філія \"Національної суспільної телерадіокомпанії України\" \"Харківська регіональна дирекція\"",
+    "studio": "television"
+  }
+},
+{
+  "type": "node",
+  "id": 13410542180,
+  "lat": 50.0066427,
+  "lon": 36.2269730,
+  "tags": {
+    "addr:housenumber": "5",
+    "addr:street": "майдан Свободи",
+    "leisure": "sports_centre",
+    "name": "MurawayNick",
+    "name:en": "MurawayNick",
+    "name:uk": "Скеледром \"МуравейНік\"",
+    "sport": "climbing",
+    "website": "https://muraway-nick.com/"
+  }
+},
+{
+  "type": "node",
+  "id": 13410542181,
+  "lat": 50.0067195,
+  "lon": 36.2267654,
+  "tags": {
+    "name": "Kharkiv Media Hub Gallery",
+    "tourism": "gallery"
+  }
+},
+{
+  "type": "node",
+  "id": 13410542182,
+  "lat": 50.0064621,
+  "lon": 36.2262956,
+  "tags": {
+    "addr:housenumber": "5",
+    "addr:street": "майдан Свободи",
+    "amenity": "community_centre",
+    "community_centre": "youth_centre",
+    "name": "Мережа Молодіжних Хабів Харківщини"
+  }
+},
+{
+  "type": "node",
+  "id": 13410542183,
+  "lat": 50.0062433,
+  "lon": 36.2271228,
+  "tags": {
+    "information": "office",
+    "name": "Харківський обласний туристсько-інформаційний центр",
+    "name:uk": "Харківський обласний туристсько-інформаційний центр",
+    "tourism": "information"
+  }
+},
+{
+  "type": "node",
+  "id": 13410542184,
+  "lat": 50.0062938,
+  "lon": 36.2269087,
+  "tags": {
+    "addr:housenumber": "5",
+    "addr:street": "майдан Свободи",
+    "name": "Обласна художня галерея \"Мистецтво Слобожанщини\"",
+    "name:uk": "Обласна художня галерея \"Мистецтво Слобожанщини\"",
+    "tourism": "gallery"
+  }
+},
+{
+  "type": "node",
+  "id": 13410542185,
+  "lat": 50.0063789,
+  "lon": 36.2269410,
+  "tags": {
+    "addr:housenumber": "5",
+    "addr:street": "майдан Свободи",
+    "museum": "local",
+    "name": "Музей місцевого самоврядування",
+    "tourism": "museum"
+  }
+},
+{
+  "type": "node",
+  "id": 13410542186,
+  "lat": 50.0065098,
+  "lon": 36.2267338,
+  "tags": {
+    "addr:housenumber": "5",
+    "addr:street": "майдан Свободи",
+    "government": "pension_fund",
+    "name": "Головне управління Пенсійного фонду України в Харківській області",
+    "name:uk": "Головне управління Пенсійного фонду України в Харківській області",
+    "office": "government"
+  }
+},
+{
+  "type": "node",
+  "id": 13410542187,
+  "lat": 50.0059478,
+  "lon": 36.2267043,
+  "tags": {
+    "addr:housenumber": "5",
+    "addr:street": "майдан Свободи",
+    "government": "social_security",
+    "name": "Харківське обласне відділення Фонду соціального захисту осіб з інвалідністю",
+    "name:uk": "Харківське обласне відділення Фонду соціального захисту осіб з інвалідністю",
+    "office": "government"
+  }
+},
+{
+  "type": "node",
+  "id": 13410542188,
+  "lat": 50.0057832,
+  "lon": 36.2264937,
+  "tags": {
+    "addr:housenumber": "5",
+    "addr:street": "майдан Свободи",
+    "government": "yes",
+    "name": "Північно-східний офіс Державної аудиторської служби України",
+    "name:uk": "Північно-східний офіс Державної аудиторської служби України",
+    "office": "government"
+  }
+},
+{
+  "type": "node",
+  "id": 13410542189,
+  "lat": 50.0058685,
+  "lon": 36.2270732,
+  "tags": {
+    "historic": "memorial",
+    "memorial": "plaque",
+    "name": "Пам'ятник монеті номіналом 3333 копійки"
+  }
+},
+{
+  "type": "node",
+  "id": 13410542190,
+  "lat": 50.0054923,
+  "lon": 36.2263347,
+  "tags": {
+    "name": "Національна агенція України з питань виявлення, розшуку та управління активами, отримані від корупційних та інших злочинів ТУ",
+    "name:uk": "Національна агенція України з питань виявлення, розшуку та управління активами, отримані від корупційних та інших злочинів ТУ",
+    "office": "government"
+  }
+},
+{
+  "type": "node",
+  "id": 13410542191,
+  "lat": 50.0056326,
+  "lon": 36.2270157,
+  "tags": {
+    "amenity": "bank",
+    "brand": "UGB",
+    "brand:en": "UGB",
+    "brand:uk": "Укргазбанк",
+    "brand:wikidata": "Q4470692",
+    "name": "UGB",
+    "name:en": "UGB",
+    "name:uk": "Укргазбанк"
+  }
+},
+{
+  "type": "node",
+  "id": 13410542193,
+  "lat": 50.0064078,
+  "lon": 36.2246103,
+  "tags": {
+    "addr:housenumber": "3",
+    "addr:street": "вулиця Юри Зойфера",
+    "name": "Шиншилка",
+    "shop": "pet"
+  }
+},
+{
+  "type": "node",
+  "id": 13410542194,
+  "lat": 50.0063177,
+  "lon": 36.2246627,
+  "tags": {
+    "addr:housenumber": "3",
+    "addr:street": "проспект Незалежності",
+    "name": "Wonder Wood",
+    "shop": "flooring"
+  }
+},
+{
+  "type": "node",
+  "id": 13410542195,
+  "lat": 50.0067833,
+  "lon": 36.2247299,
+  "tags": {
+    "clothes": "women",
+    "name": "teens.ua",
+    "shop": "clothes"
+  }
+},
+{
+  "type": "node",
+  "id": 13413449841,
+  "lat": 50.0058827,
+  "lon": 36.2329752,
+  "tags": {
+    "amenity": "parcel_locker",
+    "brand": "Нова Пошта",
+    "brand:wikidata": "Q12133863",
+    "name": "Нова пошта Поштомат №25802"
+  }
+},
+{
+  "type": "node",
+  "id": 13413449853,
+  "lat": 50.0067128,
+  "lon": 36.2245820,
+  "tags": {
+    "amenity": "parcel_locker",
+    "brand": "Нова Пошта",
+    "brand:wikidata": "Q12133863",
+    "name": "Нова пошта Поштомат №45965"
+  }
+},
+{
+  "type": "node",
+  "id": 13611405831,
+  "lat": 50.0050758,
+  "lon": 36.2339695,
+  "tags": {
+    "addr:housenumber": "7",
+    "addr:street": "майдан Свободи",
+    "name": "Агентство \"Resort tour \"",
+    "phone": "+380679147530",
+    "shop": "travel_agency",
+    "website": "http://resort-tour.com/"
+  }
+},
+{
+  "type": "node",
+  "id": 13611405832,
+  "lat": 50.0050445,
+  "lon": 36.2343618,
+  "tags": {
+    "addr:housenumber": "8",
+    "addr:street": "майдан Свободи",
+    "amenity": "studio",
+    "name": "Р1, Телеканал",
+    "phone": "+380577518384",
+    "studio": "television"
+  }
+},
+{
+  "type": "node",
+  "id": 13611405833,
+  "lat": 50.0051372,
+  "lon": 36.2337072,
+  "tags": {
+    "addr:housenumber": "7",
+    "addr:street": "майдан Свободи",
+    "leisure": "fitness_centre",
+    "name": "MOKSHA YogaStudio",
+    "phone": "+380953573470",
+    "sport": "yoga"
+  }
+},
+{
+  "type": "node",
+  "id": 13611405834,
+  "lat": 50.0051529,
+  "lon": 36.2335944,
+  "tags": {
+    "addr:housenumber": "7",
+    "addr:street": "майдан Свободи",
+    "amenity": "music_school",
+    "education": "music_school",
+    "name": "SK Vocal Studio",
+    "phone": "+380665693317",
+    "website": "https://skvocal.com/"
+  }
+},
+{
+  "type": "node",
+  "id": 13611405835,
+  "lat": 50.0051588,
+  "lon": 36.2340152,
+  "tags": {
+    "addr:housenumber": "7",
+    "addr:street": "майдан Свободи",
+    "name": "перекладач італійської",
+    "office": "translator",
+    "phone": "+380976632045"
+  }
+},
+{
+  "type": "node",
+  "id": 13611405836,
+  "lat": 50.0050980,
+  "lon": 36.2337550,
+  "tags": {
+    "addr:housenumber": "7",
+    "addr:street": "майдан Свободи",
+    "name": "Darly Solutions",
+    "office": "company",
+    "phone": "+380936709298",
+    "website": "https://darly.solutions/"
+  }
+},
+{
+  "type": "node",
+  "id": 13611405837,
+  "lat": 50.0053336,
+  "lon": 36.2334384,
+  "tags": {
+    "addr:housenumber": "7",
+    "addr:street": "майдан Свободи",
+    "name": "Advans Fors",
+    "office": "company"
+  }
+},
+{
+  "type": "node",
+  "id": 13611405838,
+  "lat": 50.0051927,
+  "lon": 36.2334199,
+  "tags": {
+    "addr:housenumber": "7",
+    "addr:street": "майдан Свободи",
+    "name": "Jardin Secret",
+    "phone": "+380951927682",
+    "shop": "beauty"
+  }
+},
+{
+  "type": "node",
+  "id": 13611405839,
+  "lat": 50.0051253,
+  "lon": 36.2333493,
+  "tags": {
+    "addr:housenumber": "7",
+    "addr:street": "майдан Свободи",
+    "brand": "Loro Piana",
+    "brand:wikidata": "Q1686544",
+    "name": "Loro Piana",
+    "phone": "+380669871000",
+    "shop": "clothes",
+    "website": "https://go.symbol.ua/TbmPl"
+  }
+},
+{
+  "type": "node",
+  "id": 13611405840,
+  "lat": 50.0052154,
+  "lon": 36.2332184,
+  "tags": {
+    "addr:housenumber": "7",
+    "addr:street": "майдан Свободи",
+    "name": "MetLife",
+    "office": "insurance",
+    "phone": "+380936431111"
+  }
+},
+{
+  "type": "node",
+  "id": 13611405841,
+  "lat": 50.0052387,
+  "lon": 36.2331029,
+  "tags": {
+    "addr:housenumber": "7",
+    "addr:street": "майдан Свободи",
+    "craft": "caterer",
+    "name": "Eshka",
+    "phone": "+380989824245"
+  }
+},
+{
+  "type": "node",
+  "id": 13611405842,
+  "lat": 50.0052916,
+  "lon": 36.2330251,
+  "tags": {
+    "addr:housenumber": "7",
+    "addr:street": "майдан Свободи",
+    "name": "ОЛЬВА-ТУР",
+    "phone": "+380672608228",
+    "shop": "travel_agency"
+  }
+},
+{
+  "type": "node",
+  "id": 13611405843,
+  "lat": 50.0052659,
+  "lon": 36.2328921,
+  "tags": {
+    "addr:housenumber": "7",
+    "addr:street": "майдан Свободи",
+    "name": "Leo Seo",
+    "office": "company",
+    "phone": "+380686010100"
+  }
+},
+{
+  "type": "node",
+  "id": 13611405844,
+  "lat": 50.0056292,
+  "lon": 36.2328703,
+  "tags": {
+    "addr:housenumber": "2",
+    "addr:street": "вулиця Трінклера",
+    "craft": "electronics_repair",
+    "name": "Servicelab",
+    "phone": "+380737399939"
+  }
+},
+{
+  "type": "node",
+  "id": 13611405845,
+  "lat": 50.0057455,
+  "lon": 36.2329226,
+  "tags": {
+    "addr:housenumber": "2",
+    "addr:street": "вулиця Трінклера",
+    "amenity": "fast_food",
+    "name": "Food.prom",
+    "phone": "+380965546252",
+    "website": "https://food-prom.com.ua/"
+  }
+},
+{
+  "type": "node",
+  "id": 13611405846,
+  "lat": 50.0058454,
+  "lon": 36.2330899,
+  "tags": {
+    "addr:housenumber": "2",
+    "addr:street": "вулиця Трінклера",
+    "name": "Tuning studio",
+    "phone": "+380632489394",
+    "shop": "beauty"
+  }
+},
+{
+  "type": "node",
+  "id": 13611405847,
+  "lat": 50.0059599,
+  "lon": 36.2332337,
+  "tags": {
+    "addr:housenumber": "2",
+    "addr:street": "вулиця Трінклера",
+    "amenity": "restaurant",
+    "cuisine": "american",
+    "name": "Гдебургер",
+    "phone": "+380668341188",
+    "website": "https://gdeburger.com/"
+  }
+},
+{
+  "type": "node",
+  "id": 13611405848,
+  "lat": 50.0060849,
+  "lon": 36.2333235,
+  "tags": {
+    "addr:housenumber": "2",
+    "addr:street": "вулиця Трінклера",
+    "hairdresser": "barber",
+    "name": "Dreamer.Barbershop",
+    "phone": "+380994717663",
+    "shop": "hairdresser"
+  }
+},
+{
+  "type": "node",
+  "id": 13611405849,
+  "lat": 50.0061469,
+  "lon": 36.2332954,
+  "tags": {
+    "addr:street": "вулиця Трінклера",
+    "amenity": "cafe",
+    "cuisine": "coffee_shop",
+    "name": "Coffeebox"
+  }
+},
+{
+  "type": "node",
+  "id": 13611405850,
+  "lat": 50.0053171,
+  "lon": 36.2326834,
+  "tags": {
+    "addr:housenumber": "7",
+    "addr:street": "майдан Свободи",
+    "amenity": "studio",
+    "name": "Медіагрупа \"Об'єктив\"",
+    "name:uk": "Медіагрупа \"Об'єктив\"",
+    "phone": "+380507631414",
+    "studio": "television",
+    "website": "https://www.objectiv.tv/"
+  }
+},
+{
+  "type": "node",
+  "id": 13611405851,
+  "lat": 50.0061323,
+  "lon": 36.2334477,
+  "tags": {
+    "addr:housenumber": "2",
+    "addr:street": "вулиця Трінклера",
+    "amenity": "music_school",
+    "education": "music_school",
+    "name": "Школа вокалу \"Purple People\"",
+    "phone": "+380638496349",
+    "website": "https://www.vocal-purplepeople.com.ua/"
+  }
+},
+{
+  "type": "node",
+  "id": 13611405852,
+  "lat": 50.0062330,
+  "lon": 36.2335361,
+  "tags": {
+    "addr:housenumber": "2",
+    "addr:street": "вулиця Трінклера",
+    "name": "Salon Team LabDC",
+    "phone": "+380682362527",
+    "shop": "beauty"
+  }
+},
+{
+  "type": "node",
+  "id": 13611405853,
+  "lat": 50.0061256,
+  "lon": 36.2342318,
+  "tags": {
+    "addr:housenumber": "10",
+    "addr:street": "проспект Незалежності",
+    "name": "Геймлофт",
+    "office": "company",
+    "phone": "+380577660713",
+    "website": "https://www.gameloft.com/"
+  }
+},
+{
+  "type": "node",
+  "id": 13611405854,
+  "lat": 50.0062006,
+  "lon": 36.2342995,
+  "tags": {
+    "addr:housenumber": "10",
+    "addr:street": "проспект Незалежності",
+    "name": "GameShop.ua",
+    "phone": "+380936375331",
+    "shop": "video_games",
+    "website": "https://game-shop.com.ua/"
+  }
+},
+{
+  "type": "node",
+  "id": 13611405855,
+  "lat": 50.0061954,
+  "lon": 36.2342038,
+  "tags": {
+    "addr:housenumber": "10",
+    "addr:street": "проспект Незалежності",
+    "brand": "Coral Travel",
+    "brand:wikidata": "Q58011479",
+    "name": "Coral Travel",
+    "phone": "+380800302929",
+    "shop": "travel_agency",
+    "website": "https://www.coraltravel.ua/"
+  }
+},
+{
+  "type": "node",
+  "id": 13611405856,
+  "lat": 50.0062838,
+  "lon": 36.2341930,
+  "tags": {
+    "addr:housenumber": "10",
+    "addr:street": "проспект Незалежності",
+    "name": "Українські вишиванки",
+    "name:uk": "Українські вишиванки",
+    "phone": "+380963821002",
+    "shop": "clothes",
+    "website": "https://modern-line.net/"
+  }
+},
+{
+  "type": "node",
+  "id": 13611405857,
+  "lat": 50.0060225,
+  "lon": 36.2341239,
+  "tags": {
+    "addr:housenumber": "10",
+    "addr:street": "проспект Незалежності",
+    "name": "Kitangry Corporation",
+    "office": "company",
+    "phone": "+380660258388"
+  }
+},
+{
+  "type": "node",
+  "id": 13611405858,
+  "lat": 50.0061863,
+  "lon": 36.2335375,
+  "tags": {
+    "addr:housenumber": "2",
+    "addr:street": "вулиця Трінклера",
+    "name": "kupiuviti.com",
+    "phone": "+380675737727",
+    "shop": "cosmetics",
+    "website": "https://kupiuviti.com/"
+  }
+},
+{
+  "type": "node",
+  "id": 13611405859,
+  "lat": 50.0061476,
+  "lon": 36.2338052,
+  "tags": {
+    "addr:housenumber": "2",
+    "addr:street": "вулиця Трінклера",
+    "name": "Anlice Studio",
+    "phone": "+380999690787",
+    "shop": "beauty"
+  }
+},
+{
+  "type": "node",
+  "id": 13891044199,
+  "lat": 50.0047872,
+  "lon": 36.2322008,
+  "tags": {
+    "name": "Держпром",
+    "name:uk": "Держпром",
+    "public_transport": "stop_position",
+    "railway": "stop",
+    "subway": "yes"
+  }
+},
+{
+  "type": "node",
+  "id": 13891044200,
+  "lat": 50.0048419,
+  "lon": 36.2323316,
+  "tags": {
+    "name": "Держпром",
+    "name:uk": "Держпром",
+    "public_transport": "stop_position",
+    "railway": "stop",
+    "subway": "yes"
+  }
+},
+{
+  "type": "node",
+  "id": 13928717944,
+  "lat": 50.0034073,
+  "lon": 36.2271291,
+  "tags": {
+    "name": "Світ узбережжя",
+    "name:en": "Coastal world",
+    "name:ru": "Мир побережья",
+    "name:uk": "Світ узбережжя",
+    "tourism": "zoo",
+    "zoo": "thematic_area"
+  }
+},
+{
+  "type": "node",
+  "id": 13977756923,
+  "lat": 50.0059314,
+  "lon": 36.2340419,
+  "tags": {
+    "addr:housenumber": "10",
+    "addr:street": "проспект Незалежності",
+    "amenity": "school",
+    "education": "school",
+    "email": "angstremua@gmail.com",
+    "name": "Харківський приватний Ліцей «Ангстрем»",
+    "name:ang": "Kharkiv Private Lyceum \"Angstrem\"",
+    "name:ru": "Харьковский частный лицей «Ангстрем»",
+    "name:uk": "Харківський приватний Ліцей «Ангстрем»",
+    "phone": "+380 95 6789 003",
+    "website": "https://angstremua.com/"
+  }
+},
+{
+  "type": "node",
+  "id": 14497302295,
+  "lat": 50.0062209,
+  "lon": 36.2330072,
+  "tags": {
+    "name": "Станція метро \"Держпром\" (висадка)",
+    "name:uk": "Станція метро \"Держпром\" (висадка)",
+    "public_transport": "stop_position",
+    "trolleybus": "yes"
+  }
+},
+{
+  "type": "node",
+  "id": 14497302298,
+  "lat": 50.0054951,
+  "lon": 36.2315638,
+  "tags": {
+    "bench": "yes",
+    "bin": "yes",
+    "bus": "yes",
+    "highway": "bus_stop",
+    "lit": "yes",
+    "name": "Станція метро  \"Держпром\"",
+    "name:en": "\"Derzhprom\" metro station",
+    "name:ru": "Станция метро \"Госпром\"",
+    "name:uk": "Станція метро  \"Держпром\"",
+    "public_transport": "platform",
+    "shelter": "no"
+  }
+},
+{
+  "type": "node",
+  "id": 14497302300,
+  "lat": 50.0059925,
+  "lon": 36.2306716,
+  "tags": {
+    "bus": "yes",
+    "name": "Станція метро  \"Держпром\"",
+    "name:uk": "Станція метро  \"Держпром\"",
+    "public_transport": "stop_position"
+  }
+},
+{
+  "type": "node",
+  "id": 14497310001,
+  "lat": 50.0054227,
+  "lon": 36.2314221,
+  "tags": {
+    "name": "Станція метро  \"Держпром\"",
+    "name:uk": "Станція метро  \"Держпром\"",
+    "public_transport": "stop_position",
+    "trolleybus": "yes"
+  }
+},
+{
+  "type": "node",
+  "id": 14497310004,
+  "lat": 50.0057509,
+  "lon": 36.2309592,
+  "tags": {
+    "bus": "yes",
+    "name": "Станція метро  \"Держпром\"",
+    "name:uk": "Станція метро  \"Держпром\"",
+    "public_transport": "stop_position"
+  }
+},
+{
+  "type": "way",
+  "id": 23682783,
+  "center": {
+    "lat": 50.0069484,
+    "lon": 36.2263064
+  },
+  "tags": {
+    "highway": "primary",
+    "lanes": "3",
+    "lit": "yes",
+    "maxspeed": "50",
+    "name": "проспект Незалежності",
+    "name:en": "Nezalezhnosti avenue",
+    "name:etymology:wikidata": "Q11796287",
+    "name:pl": "prospekt Niezależnośći",
+    "name:ru": "проспект Независимости",
+    "name:uk": "проспект Незалежності",
+    "old_name": "Правди проспект",
+    "old_name:en": "Pravdy Avenue",
+    "old_name:uk": "Правди проспект",
+    "oneway": "yes",
+    "sidewalk:both": "separate",
+    "smoothness": "good",
+    "surface": "asphalt"
+  }
+},
+{
+  "type": "way",
+  "id": 29469010,
+  "center": {
+    "lat": 50.0058242,
+    "lon": 36.2248831
+  },
+  "tags": {
+    "direction": "forward",
+    "highway": "residential",
+    "lane_markings": "no",
+    "lanes": "2",
+    "maxspeed": "50",
+    "name": "проспект Незалежності",
+    "name:etymology:wikidata": "Q11796287",
+    "name:pl": "prospekt Niezależnośći",
+    "name:ru": "проспект Независимости",
+    "name:uk": "проспект Незалежності",
+    "old_name": "Правди проспект",
+    "old_name:en": "Pravdy Avenue",
+    "old_name:ru": "Правды проспект",
+    "old_name:uk": "Правди проспект",
+    "oneway": "no",
+    "sidewalk:both": "separate",
+    "surface": "asphalt"
+  }
+},
+{
+  "type": "way",
+  "id": 29469011,
+  "center": {
+    "lat": 50.0046895,
+    "lon": 36.2222971
+  },
+  "tags": {
+    "highway": "residential",
+    "lane_markings": "no",
+    "name": "Клочківський узвіз",
+    "name:ru": "Клочковский спуск",
+    "name:uk": "Клочківський узвіз",
+    "old_name": "Пасіонарії узвіз",
+    "old_name:en": "Pasionariyi Descent",
+    "sidewalk:left": "no",
+    "sidewalk:right": "separate",
+    "surface": "asphalt"
+  }
+},
+{
+  "type": "way",
+  "id": 33603466,
+  "center": {
+    "lat": 50.0068814,
+    "lon": 36.2231936
+  },
+  "tags": {
+    "highway": "residential",
+    "lanes": "2",
+    "lit": "yes",
+    "name": "вулиця Юри Зойфера",
+    "name:en": "Yury Zoyfera Street",
+    "name:etymology:wikidata": "Q45267",
+    "name:ru": "улица Юры Зойфера",
+    "name:uk": "вулиця Юри Зойфера",
+    "old_name": "Анрі Барбюса вулиця",
+    "sidewalk:both": "separate",
+    "surface": "asphalt",
+    "wikidata": "Q12091195",
+    "wikipedia": "uk:Вулиця Юри Зойфера"
+  }
+},
+{
+  "type": "way",
+  "id": 34871960,
+  "center": {
+    "lat": 50.0064102,
+    "lon": 36.2254481
+  },
+  "tags": {
+    "highway": "primary",
+    "lanes": "1",
+    "maxspeed": "50",
+    "name": "вулиця Юри Зойфера",
+    "name:en": "Yury Zoyfera Street",
+    "name:etymology:wikidata": "Q45267",
+    "name:ru": "улица Юры Зойфера",
+    "name:uk": "вулиця Юри Зойфера",
+    "old_name": "Анрі Барбюса вулиця",
+    "oneway": "yes",
+    "sidewalk:both": "separate",
+    "smoothness": "good",
+    "surface": "asphalt",
+    "turn:lanes": "left;through"
+  }
+},
+{
+  "type": "way",
+  "id": 102565210,
+  "center": {
+    "lat": 50.0061120,
+    "lon": 36.2341789
+  },
+  "tags": {
+    "addr:housenumber": "10",
+    "addr:postcode": "61058",
+    "addr:street": "проспект Незалежності",
+    "building": "office",
+    "building:entrances": "1",
+    "building:levels": "5",
+    "name": "ТОЦ Квартал",
+    "roof:shape": "flat"
+  }
+},
+{
+  "type": "way",
+  "id": 106526545,
+  "center": {
+    "lat": 50.0047880,
+    "lon": 36.2248605
+  },
+  "tags": {
+    "bridge": "yes",
+    "foot": "yes",
+    "highway": "footway",
+    "layer": "1",
+    "name": "Зоологічний міст",
+    "name:en": "Zoolohichnyi bridge",
+    "name:etymology:wikidata": "Q4496313",
+    "name:ru": "Зоологический мост",
+    "name:uk": "Зоологічний міст",
+    "smoothness": "excellent",
+    "source": "Bing",
+    "surface": "paving_stones",
+    "wikidata": "Q21563278",
+    "wikipedia": "uk:Зоологічний міст"
+  }
+},
+{
+  "type": "way",
+  "id": 108448647,
+  "center": {
+    "lat": 50.0063748,
+    "lon": 36.2326420
+  },
+  "tags": {
+    "addr:housenumber": "2",
+    "addr:street": "проспект Незалежності",
+    "building": "hotel",
+    "building:levels": "13",
+    "internet_access": "wlan",
+    "name": "Kharkiv Palace",
+    "name:en": "Kharkiv Palace",
+    "name:uk": "Kharkiv Palace",
+    "opening_hours": "24/7",
+    "roof:shape": "flat",
+    "stars": "5",
+    "tourism": "hotel",
+    "website": "https://kharkiv-palace.com/",
+    "wheelchair": "yes",
+    "wikidata": "Q16713591",
+    "wikipedia": "uk:Харків Палац (готель)"
+  }
+},
+{
+  "type": "way",
+  "id": 128916041,
+  "center": {
+    "lat": 50.0037346,
+    "lon": 36.2304021
+  },
+  "tags": {
+    "amenity": "restaurant",
+    "building": "yes",
+    "cuisine": "pizza",
+    "name": "Ti Amo"
+  }
+},
+{
+  "type": "way",
+  "id": 131446383,
+  "center": {
+    "lat": 50.0048015,
+    "lon": 36.2322932
+  },
+  "tags": {
+    "area": "yes",
+    "bench": "yes",
+    "bin": "no",
+    "covered": "yes",
+    "departures_board": "no",
+    "layer": "-4",
+    "lit": "yes",
+    "location": "underground",
+    "name": "Держпром",
+    "name:uk": "Держпром",
+    "operator": "Харківський метрополітен",
+    "public_transport": "platform",
+    "railway": "platform",
+    "subway": "yes"
+  }
+},
+{
+  "type": "way",
+  "id": 131446400,
+  "center": {
+    "lat": 50.0042312,
+    "lon": 36.2343549
+  },
+  "tags": {
+    "area": "yes",
+    "bench": "yes",
+    "bin": "no",
+    "covered": "yes",
+    "departures_board": "no",
+    "layer": "-2",
+    "lit": "yes",
+    "location": "underground",
+    "name": "Університет",
+    "name:uk": "Університет",
+    "operator": "Харківський метрополітен",
+    "public_transport": "platform",
+    "railway": "platform",
+    "subway": "yes",
+    "wheelchair": "limited"
+  }
+},
+{
+  "type": "way",
+  "id": 131670500,
+  "center": {
+    "lat": 50.0056995,
+    "lon": 36.2324116
+  },
+  "tags": {
+    "highway": "tertiary",
+    "lanes": "2",
+    "maxspeed": "UA:urban",
+    "name": "вулиця Трінклера",
+    "name:en": "Trinklera Street",
+    "name:etymology:wikidata": "Q4463126",
+    "name:ru": "Тринклера улица",
+    "name:uk": "вулиця Трінклера",
+    "sidewalk:both": "separate",
+    "surface": "asphalt",
+    "trolley_wire": "yes"
+  }
+},
+{
+  "type": "way",
+  "id": 154686329,
+  "center": {
+    "lat": 50.0072339,
+    "lon": 36.2286552
+  },
+  "tags": {
+    "highway": "secondary",
+    "lanes": "5",
+    "lanes:backward": "2",
+    "lanes:forward": "3",
+    "name": "проспект Науки",
+    "name:etymology:wikidata": "Q336",
+    "name:ru": "проспект Науки",
+    "name:uk": "проспект Науки",
+    "old_name": "Леніна проспект",
+    "old_name:ru": "Ленина проспект",
+    "oneway": "no",
+    "sidewalk:both": "separate",
+    "surface": "paving_stones",
+    "trolley_wire": "yes"
+  }
+},
+{
+  "type": "way",
+  "id": 154686330,
+  "center": {
+    "lat": 50.0066126,
+    "lon": 36.2279507
+  },
+  "tags": {
+    "highway": "service",
+    "living_street": "yes",
+    "maxspeed": "50",
+    "name": "майдан Свободи",
+    "name:de": "Freiheitsplatz",
+    "name:en": "Freedom Square",
+    "name:es": "Plaza de la Libertad",
+    "name:etymology:wikidata": "Q2979",
+    "name:fr": "Place de la Liberté",
+    "name:it": "Piazza della Libertà",
+    "name:nl": "Vrijheidsplein",
+    "name:pl": "plac Wolności",
+    "name:ru": "площадь Свободы",
+    "name:uk": "майдан Свободи",
+    "oneway": "no",
+    "surface": "asphalt",
+    "wikidata": "Q961993",
+    "wikipedia": "uk:Майдан Свободи (Харків)"
+  }
+},
+{
+  "type": "way",
+  "id": 181582501,
+  "center": {
+    "lat": 50.0063332,
+    "lon": 36.2337248
+  },
+  "tags": {
+    "addr:housenumber": "8",
+    "building": "yes",
+    "building:levels": "14",
+    "email": "reservation@hotel.kharkov.com",
+    "name": "Харків",
+    "name:en": "Kharkiv",
+    "name:uk": "Харків",
+    "phone": "+380 57 758 0153",
+    "postal_code": "61022",
+    "roof:shape": "flat",
+    "tourism": "hotel",
+    "website": "https://www.hotel.kharkov.com"
+  }
+},
+{
+  "type": "way",
+  "id": 182033633,
+  "center": {
+    "lat": 50.0053543,
+    "lon": 36.2345393
+  },
+  "tags": {
+    "addr:housenumber": "12",
+    "addr:street": "проспект Незалежності",
+    "building": "yes",
+    "building:colour": "#fff7bf",
+    "building:levels": "2",
+    "height": "14.5",
+    "name": "Кафедра анатомії людини Харківського національного медичного університету",
+    "name:en": "The Department of Human Anatomy of Kharkiv National Medical University",
+    "name:uk": "Кафедра анатомії людини Харківського національного медичного університету",
+    "roof:colour": "#a0afa8",
+    "roof:height": "1.5",
+    "roof:shape": "hipped",
+    "website": "https://knmu.edu.ua/departments/kafedra-anatomiyi-lyudyny-klinichnoyi-anatomiyi-ta-operatyvnoyi-hirurgiyi/"
+  }
+},
+{
+  "type": "way",
+  "id": 183042069,
+  "center": {
+    "lat": 50.0039260,
+    "lon": 36.2254000
+  },
+  "tags": {
+    "attraction": "animal",
+    "building": "yes",
+    "building:colour": "#757268",
+    "building:levels": "2",
+    "name": "Будинок приматів",
+    "name:en": "House of primates",
+    "name:ru": "Дом приматов",
+    "name:uk": "Будинок приматів",
+    "roof:colour": "#c4c5b6",
+    "roof:shape": "flat"
+  }
+},
+{
+  "type": "way",
+  "id": 195711375,
+  "center": {
+    "lat": 50.0060236,
+    "lon": 36.2273801
+  },
+  "tags": {
+    "highway": "service",
+    "living_street": "yes",
+    "motor_vehicle": "no",
+    "name": "майдан Свободи",
+    "name:de": "Freiheitsplatz",
+    "name:en": "Freedom Square",
+    "name:es": "Plaza de la Libertad",
+    "name:etymology:wikidata": "Q2979",
+    "name:fr": "Place de la Liberté",
+    "name:it": "Piazza della Libertà",
+    "name:nl": "Vrijheidsplein",
+    "name:pl": "plac Wolności",
+    "name:ru": "площадь Свободы",
+    "name:uk": "майдан Свободи",
+    "surface": "asphalt",
+    "wikidata": "Q961993",
+    "wikipedia": "uk:Майдан Свободи (Харків)"
+  }
+},
+{
+  "type": "way",
+  "id": 195711376,
+  "center": {
+    "lat": 50.0061434,
+    "lon": 36.2267916
+  },
+  "tags": {
+    "highway": "service",
+    "living_street": "yes",
+    "motor_vehicle": "no",
+    "motorcar": "yes",
+    "name": "майдан Свободи",
+    "name:de": "Freiheitsplatz",
+    "name:en": "Freedom Square",
+    "name:es": "Plaza de la Libertad",
+    "name:etymology:wikidata": "Q2979",
+    "name:fr": "Place de la Liberté",
+    "name:it": "Piazza della Libertà",
+    "name:nl": "Vrijheidsplein",
+    "name:pl": "plac Wolności",
+    "name:ru": "площадь Свободы",
+    "name:uk": "майдан Свободи",
+    "psv": "no",
+    "surface": "asphalt",
+    "wikidata": "Q961993",
+    "wikipedia": "uk:Майдан Свободи (Харків)"
+  }
+},
+{
+  "type": "way",
+  "id": 195711377,
+  "center": {
+    "lat": 50.0062377,
+    "lon": 36.2263284
+  },
+  "tags": {
+    "highway": "service",
+    "living_street": "yes",
+    "motor_vehicle": "no",
+    "name": "майдан Свободи",
+    "name:de": "Freiheitsplatz",
+    "name:en": "Freedom Square",
+    "name:es": "Plaza de la Libertad",
+    "name:etymology:wikidata": "Q2979",
+    "name:fr": "Place de la Liberté",
+    "name:it": "Piazza della Libertà",
+    "name:nl": "Vrijheidsplein",
+    "name:pl": "plac Wolności",
+    "name:ru": "площадь Свободы",
+    "name:uk": "майдан Свободи",
+    "surface": "asphalt",
+    "wikidata": "Q961993",
+    "wikipedia": "uk:Майдан Свободи (Харків)"
+  }
+},
+{
+  "type": "way",
+  "id": 195711378,
+  "center": {
+    "lat": 50.0068087,
+    "lon": 36.2277356
+  },
+  "tags": {
+    "highway": "service",
+    "maxspeed": "50",
+    "name": "майдан Свободи",
+    "name:de": "Freiheitsplatz",
+    "name:en": "Freedom Square",
+    "name:es": "Plaza de la Libertad",
+    "name:etymology:wikidata": "Q2979",
+    "name:fr": "Place de la Liberté",
+    "name:it": "Piazza della Libertà",
+    "name:nl": "Vrijheidsplein",
+    "name:pl": "plac Wolności",
+    "name:ru": "площадь Свободы",
+    "name:uk": "майдан Свободи",
+    "oneway": "no",
+    "surface": "asphalt",
+    "tunnel": "building_passage",
+    "wikidata": "Q961993",
+    "wikipedia": "uk:Майдан Свободи (Харків)"
+  }
+},
+{
+  "type": "way",
+  "id": 195711379,
+  "center": {
+    "lat": 50.0060884,
+    "lon": 36.2270618
+  },
+  "tags": {
+    "highway": "service",
+    "maxspeed": "50",
+    "motor_vehicle": "no",
+    "name": "майдан Свободи",
+    "name:de": "Freiheitsplatz",
+    "name:en": "Freedom Square",
+    "name:es": "Plaza de la Libertad",
+    "name:etymology:wikidata": "Q2979",
+    "name:fr": "Place de la Liberté",
+    "name:it": "Piazza della Libertà",
+    "name:nl": "Vrijheidsplein",
+    "name:pl": "plac Wolności",
+    "name:ru": "площадь Свободы",
+    "name:uk": "майдан Свободи",
+    "surface": "asphalt",
+    "tunnel": "building_passage",
+    "wikidata": "Q961993",
+    "wikipedia": "uk:Майдан Свободи (Харків)"
+  }
+},
+{
+  "type": "way",
+  "id": 195711380,
+  "center": {
+    "lat": 50.0061950,
+    "lon": 36.2265381
+  },
+  "tags": {
+    "highway": "service",
+    "maxspeed": "50",
+    "motor_vehicle": "no",
+    "name": "майдан Свободи",
+    "name:de": "Freiheitsplatz",
+    "name:en": "Freedom Square",
+    "name:es": "Plaza de la Libertad",
+    "name:etymology:wikidata": "Q2979",
+    "name:fr": "Place de la Liberté",
+    "name:it": "Piazza della Libertà",
+    "name:nl": "Vrijheidsplein",
+    "name:pl": "plac Wolności",
+    "name:ru": "площадь Свободы",
+    "name:uk": "майдан Свободи",
+    "surface": "asphalt",
+    "tunnel": "building_passage",
+    "wikidata": "Q961993",
+    "wikipedia": "uk:Майдан Свободи (Харків)"
+  }
+},
+{
+  "type": "way",
+  "id": 204038634,
+  "center": {
+    "lat": 50.0053004,
+    "lon": 36.2316191
+  },
+  "tags": {
+    "highway": "secondary",
+    "lane_markings": "no",
+    "name": "майдан Свободи",
+    "name:en": "Svobody Square",
+    "name:etymology:wikidata": "Q2979",
+    "name:pl": "plac Wolności",
+    "name:ru": "площадь Свободы",
+    "name:uk": "майдан Свободи",
+    "smoothness": "intermediate",
+    "surface": "sett",
+    "trolley_wire": "yes",
+    "wikidata": "Q961993",
+    "wikipedia": "uk:Майдан Свободи (Харків)"
+  }
+},
+{
+  "type": "way",
+  "id": 241228475,
+  "center": {
+    "lat": 50.0066161,
+    "lon": 36.2339397
+  },
+  "tags": {
+    "highway": "primary",
+    "lanes": "4",
+    "lit": "yes",
+    "maxspeed": "UA:urban",
+    "name": "проспект Незалежності",
+    "name:en": "Nezalezhnosti avenue",
+    "name:etymology:wikidata": "Q11796287",
+    "name:pl": "prospekt Niezależnośći",
+    "name:ru": "проспект Независимости",
+    "name:uk": "проспект Незалежності",
+    "old_name": "Правди проспект",
+    "old_name:en": "Pravdy Avenue",
+    "old_name:uk": "Правди проспект",
+    "sidewalk:both": "separate",
+    "surface": "asphalt",
+    "trolley_wire": "yes"
+  }
+},
+{
+  "type": "way",
+  "id": 252886665,
+  "center": {
+    "lat": 50.0048736,
+    "lon": 36.2338204
+  },
+  "tags": {
+    "highway": "secondary",
+    "lane_markings": "no",
+    "maxspeed": "30",
+    "motor_vehicle": "yes",
+    "name": "майдан Свободи",
+    "name:en": "Svobody Square",
+    "name:etymology:wikidata": "Q2979",
+    "name:pl": "plac Wolności",
+    "name:ru": "площадь Свободы",
+    "name:uk": "майдан Свободи",
+    "sidewalk:left": "separate",
+    "sidewalk:right": "yes",
+    "smoothness": "intermediate",
+    "source:maxspeed": "sign",
+    "surface": "sett",
+    "wikidata": "Q961993",
+    "wikipedia": "uk:Майдан Свободи (Харків)"
+  }
+},
+{
+  "type": "way",
+  "id": 277836744,
+  "center": {
+    "lat": 50.0068343,
+    "lon": 36.2343753
+  },
+  "tags": {
+    "leisure": "park",
+    "name": "сквер ім. Людмили Гурченко",
+    "name:en": "Lyudmila Gurchenko park",
+    "name:ru": "сквер им. Людмилы Гурченко",
+    "name:uk": "сквер ім. Людмили Гурченко",
+    "opening_hours": "24/7"
+  }
+},
+{
+  "type": "way",
+  "id": 327921789,
+  "center": {
+    "lat": 50.0300340,
+    "lon": 36.2197306
+  },
+  "tags": {
+    "electrified": "rail",
+    "frequency": "0",
+    "gauge": "1520",
+    "layer": "-4",
+    "name": "Олексіївська",
+    "name:en": "Oleksiivska",
+    "name:ru": "Алексеевская",
+    "name:uk": "Олексіївська",
+    "oneway": "yes",
+    "operator": "Харківський метрополітен",
+    "railway": "subway",
+    "railway:track_ref": "II",
+    "tunnel": "yes",
+    "usage": "main",
+    "voltage": "750"
+  }
+},
+{
+  "type": "way",
+  "id": 346335614,
+  "center": {
+    "lat": 50.0012546,
+    "lon": 36.2306123
+  },
+  "tags": {
+    "leisure": "park",
+    "name": "Міський сад імені Тараса Шевченка",
+    "name:de": "Taras-Schewtschenko-Garten",
+    "name:en": "Taras Shevchenko Garden",
+    "name:etymology:wikidata": "Q134958",
+    "name:ru": "Сад имени Тараса Шевченко",
+    "name:uk": "Міський сад імені Тараса Шевченка",
+    "opening_hours": "24/7",
+    "wikidata": "Q4145702",
+    "wikipedia": "uk:Сад імені Тараса Шевченка (Харків)"
+  }
+},
+{
+  "type": "way",
+  "id": 383036885,
+  "center": {
+    "lat": 50.0048924,
+    "lon": 36.2253527
+  },
+  "tags": {
+    "cutting": "yes",
+    "highway": "secondary",
+    "incline": "up",
+    "lanes": "2",
+    "lit": "yes",
+    "maxspeed": "50",
+    "name": "Клочківський узвіз",
+    "name:en": "Klochkovskyi Uzviz",
+    "name:ru": "Клочковский спуск",
+    "name:uk": "Клочківський узвіз",
+    "old_name:en": "Pasionariyi Descent",
+    "old_name:ru": "Пассионарии спуск",
+    "old_name:uk": "Пасіонарії узвіз",
+    "sidewalk": "no",
+    "smoothness": "excellent",
+    "surface": "asphalt",
+    "wikidata": "Q4438255"
+  }
+},
+{
+  "type": "way",
+  "id": 383036887,
+  "center": {
+    "lat": 50.0054835,
+    "lon": 36.2276258
+  },
+  "tags": {
+    "highway": "secondary",
+    "lanes": "4",
+    "maxspeed": "50",
+    "name": "майдан Свободи",
+    "name:en": "Svobody Square",
+    "name:etymology:wikidata": "Q2979",
+    "name:pl": "plac Wolności",
+    "name:ru": "площадь Свободы",
+    "name:uk": "майдан Свободи",
+    "sidewalk:both": "separate",
+    "smoothness": "intermediate",
+    "surface": "sett",
+    "wikidata": "Q961993",
+    "wikipedia": "uk:Майдан Свободи (Харків)"
+  }
+},
+{
+  "type": "way",
+  "id": 397525959,
+  "center": {
+    "lat": 50.0029886,
+    "lon": 36.2316670
+  },
+  "tags": {
+    "foot": "yes",
+    "highway": "footway",
+    "lit": "yes",
+    "name": "Алея дружби",
+    "name:uk": "Алея дружби",
+    "surface": "asphalt"
+  }
+},
+{
+  "type": "way",
+  "id": 417092805,
+  "center": {
+    "lat": 50.0061599,
+    "lon": 36.2299299
+  },
+  "tags": {
+    "highway": "secondary",
+    "lanes": "4",
+    "maxspeed": "50",
+    "name": "майдан Свободи",
+    "name:en": "Svobody Square",
+    "name:etymology:wikidata": "Q2979",
+    "name:pl": "plac Wolności",
+    "name:ru": "площадь Свободы",
+    "name:uk": "майдан Свободи",
+    "sidewalk:both": "separate",
+    "smoothness": "intermediate",
+    "surface": "sett",
+    "trolley_wire": "yes",
+    "wikidata": "Q961993",
+    "wikipedia": "uk:Майдан Свободи (Харків)"
+  }
+},
+{
+  "type": "way",
+  "id": 459058531,
+  "center": {
+    "lat": 50.0035625,
+    "lon": 36.2316043
+  },
+  "tags": {
+    "amenity": "restaurant",
+    "building": "yes",
+    "internet_access": "wlan",
+    "name": "Терем",
+    "name:uk": "Терем"
+  }
+},
+{
+  "type": "way",
+  "id": 486231799,
+  "center": {
+    "lat": 50.0063626,
+    "lon": 36.2257151
+  },
+  "tags": {
+    "highway": "service",
+    "living_street": "yes",
+    "motor_vehicle": "no",
+    "name": "майдан Свободи",
+    "name:de": "Freiheitsplatz",
+    "name:en": "Freedom Square",
+    "name:es": "Plaza de la Libertad",
+    "name:etymology:wikidata": "Q2979",
+    "name:fr": "Place de la Liberté",
+    "name:it": "Piazza della Libertà",
+    "name:nl": "Vrijheidsplein",
+    "name:pl": "plac Wolności",
+    "name:ru": "площадь Свободы",
+    "name:uk": "майдан Свободи",
+    "oneway": "no",
+    "surface": "asphalt",
+    "wikidata": "Q961993",
+    "wikipedia": "uk:Майдан Свободи (Харків)"
+  }
+},
+{
+  "type": "way",
+  "id": 506963199,
+  "center": {
+    "lat": 50.0034920,
+    "lon": 36.2323121
+  },
+  "tags": {
+    "addr:housenumber": "37-Б",
+    "addr:street": "Сумська вулиця",
+    "amenity": "restaurant",
+    "building": "yes",
+    "cuisine": "italian;european;kebab;seafood",
+    "name": "True Price Сад Шевченко",
+    "name:en": "True Price sad Shevchenko",
+    "name:ru": "True Price Сад Шевченко",
+    "name:uk": "True Price Сад Шевченко",
+    "opening_hours": "Mo-Su 10:00-23:00",
+    "phone": "066 9 333 4 55",
+    "website": "https://trueprice.ua/main/sad_shevchenko/"
+  }
+},
+{
+  "type": "way",
+  "id": 506963216,
+  "center": {
+    "lat": 50.0040177,
+    "lon": 36.2322531
+  },
+  "tags": {
+    "building": "retail",
+    "name": "Кулиничі",
+    "name:uk": "Кулиничі",
+    "roof:shape": "flat"
+  }
+},
+{
+  "type": "way",
+  "id": 586052751,
+  "center": {
+    "lat": 50.0065427,
+    "lon": 36.2284705
+  },
+  "tags": {
+    "highway": "secondary",
+    "lanes": "4",
+    "maxspeed": "50",
+    "name": "майдан Свободи",
+    "name:en": "Svobody Square",
+    "name:etymology:wikidata": "Q2979",
+    "name:pl": "plac Wolności",
+    "name:ru": "площадь Свободы",
+    "name:uk": "майдан Свободи",
+    "sidewalk:both": "separate",
+    "smoothness": "intermediate",
+    "surface": "sett",
+    "wikidata": "Q961993",
+    "wikipedia": "uk:Майдан Свободи (Харків)"
+  }
+},
+{
+  "type": "way",
+  "id": 586052933,
+  "center": {
+    "lat": 50.0062083,
+    "lon": 36.2278843
+  },
+  "tags": {
+    "highway": "secondary",
+    "lanes": "4",
+    "maxspeed": "50",
+    "name": "майдан Свободи",
+    "name:en": "Svobody Square",
+    "name:etymology:wikidata": "Q2979",
+    "name:pl": "plac Wolności",
+    "name:ru": "площадь Свободы",
+    "name:uk": "майдан Свободи",
+    "sidewalk:both": "separate",
+    "smoothness": "intermediate",
+    "surface": "sett",
+    "wikidata": "Q961993",
+    "wikipedia": "uk:Майдан Свободи (Харків)"
+  }
+},
+{
+  "type": "way",
+  "id": 639438024,
+  "center": {
+    "lat": 50.0012546,
+    "lon": 36.2306123
+  },
+  "tags": {
+    "boundary": "protected_area",
+    "name": "Ботанічна памʼятка природи «Сад ім. Т.Г. Шевченка»",
+    "name:en": "Botanical nature monument «Taras Shevchenko's Garden»",
+    "name:ru": "Ботаническая памятка природы \"Сад им. Т.Г. Шевченко\"",
+    "name:uk": "Ботанічна памʼятка природи «Сад ім. Т.Г. Шевченка»",
+    "note": "referencing is bad",
+    "protect_class": "3",
+    "protection_status": "local",
+    "protection_title": "nature_monument"
+  }
+},
+{
+  "type": "way",
+  "id": 722629178,
+  "center": {
+    "lat": 50.0039303,
+    "lon": 36.2312186
+  },
+  "tags": {
+    "addr:housenumber": "35-А",
+    "addr:street": "Сумская вулиця",
+    "amenity": "restaurant",
+    "building": "yes",
+    "cuisine": "georgian",
+    "name": "Той самий Баранчик",
+    "name:en": "The same Baranchyk",
+    "name:uk": "Той самий Баранчик",
+    "opening_hours": "Mo-Su 12:00-23:00",
+    "phone": "+380 50 352 5202",
+    "website": "https://www.instagram.com/barashek.kharkov/",
+    "wheelchair": "limited"
+  }
+},
+{
+  "type": "way",
+  "id": 722838779,
+  "center": {
+    "lat": 50.0024351,
+    "lon": 36.2516511
+  },
+  "tags": {
+    "electrified": "rail",
+    "frequency": "0",
+    "gauge": "1520",
+    "layer": "-2",
+    "name": "Салтівська лінія",
+    "name:en": "Saltivska line",
+    "name:ru": "Салтовская линия",
+    "name:uk": "Салтівська лінія",
+    "oneway": "-1",
+    "operator": "Харківський метрополітен",
+    "railway": "subway",
+    "railway:track_ref": "II",
+    "tunnel": "yes",
+    "usage": "main",
+    "voltage": "750",
+    "wikidata": "Q2332390",
+    "wikipedia": "uk:Салтівська лінія"
+  }
+},
+{
+  "type": "way",
+  "id": 744553698,
+  "center": {
+    "lat": 50.0057676,
+    "lon": 36.2276176
+  },
+  "tags": {
+    "highway": "secondary",
+    "lanes": "4",
+    "maxspeed": "50",
+    "name": "майдан Свободи",
+    "name:en": "Svobody Square",
+    "name:etymology:wikidata": "Q2979",
+    "name:pl": "plac Wolności",
+    "name:ru": "площадь Свободы",
+    "name:uk": "майдан Свободи",
+    "sidewalk:both": "separate",
+    "smoothness": "intermediate",
+    "surface": "sett",
+    "wikidata": "Q961993",
+    "wikipedia": "uk:Майдан Свободи (Харків)"
+  }
+},
+{
+  "type": "way",
+  "id": 744553699,
+  "center": {
+    "lat": 50.0053227,
+    "lon": 36.2277036
+  },
+  "tags": {
+    "highway": "secondary",
+    "lanes": "4",
+    "maxspeed": "50",
+    "name": "майдан Свободи",
+    "name:en": "Svobody Square",
+    "name:etymology:wikidata": "Q2979",
+    "name:pl": "plac Wolności",
+    "name:ru": "площадь Свободы",
+    "name:uk": "майдан Свободи",
+    "sidewalk:both": "separate",
+    "smoothness": "intermediate",
+    "surface": "sett",
+    "wikidata": "Q961993",
+    "wikipedia": "uk:Майдан Свободи (Харків)"
+  }
+},
+{
+  "type": "way",
+  "id": 746939709,
+  "center": {
+    "lat": 50.0042908,
+    "lon": 36.2324540
+  },
+  "tags": {
+    "highway": "secondary",
+    "lanes": "4",
+    "maxspeed": "30",
+    "motor_vehicle": "yes",
+    "name": "майдан Свободи",
+    "name:en": "Svobody Square",
+    "name:etymology:wikidata": "Q2979",
+    "name:pl": "plac Wolności",
+    "name:ru": "площадь Свободы",
+    "name:uk": "майдан Свободи",
+    "sidewalk:left": "separate",
+    "sidewalk:right": "yes",
+    "smoothness": "intermediate",
+    "source:maxspeed": "sign",
+    "surface": "sett",
+    "vehicle:conditional": "no @ (2021 Nov 02 - 2022 Mar 31)",
+    "wikidata": "Q961993",
+    "wikipedia": "uk:Майдан Свободи (Харків)"
+  }
+},
+{
+  "type": "way",
+  "id": 749921078,
+  "center": {
+    "lat": 50.0045017,
+    "lon": 36.2256906
+  },
+  "tags": {
+    "building": "office",
+    "building:colour": "#edeb80",
+    "building:levels": "3",
+    "name": "Адміністрація",
+    "name:en": "Administration",
+    "name:uk": "Адміністрація",
+    "roof:colour": "#5c6c50",
+    "roof:shape": "hipped"
+  }
+},
+{
+  "type": "way",
+  "id": 758514794,
+  "center": {
+    "lat": 50.0056163,
+    "lon": 36.2311296
+  },
+  "tags": {
+    "highway": "secondary",
+    "lanes": "4",
+    "name": "майдан Свободи",
+    "name:en": "Svobody Square",
+    "name:etymology:wikidata": "Q2979",
+    "name:pl": "plac Wolności",
+    "name:ru": "площадь Свободы",
+    "name:uk": "майдан Свободи",
+    "smoothness": "intermediate",
+    "surface": "sett",
+    "trolley_wire": "yes",
+    "wikidata": "Q961993",
+    "wikipedia": "uk:Майдан Свободи (Харків)"
+  }
+},
+{
+  "type": "way",
+  "id": 814054453,
+  "center": {
+    "lat": 50.0049887,
+    "lon": 36.2284957
+  },
+  "tags": {
+    "highway": "secondary",
+    "lanes": "4",
+    "maxspeed": "50",
+    "motor_vehicle": "yes",
+    "name": "майдан Свободи",
+    "name:en": "Svobody Square",
+    "name:etymology:wikidata": "Q2979",
+    "name:pl": "plac Wolności",
+    "name:ru": "площадь Свободы",
+    "name:uk": "майдан Свободи",
+    "sidewalk:both": "separate",
+    "smoothness": "intermediate",
+    "surface": "sett",
+    "wikidata": "Q961993",
+    "wikipedia": "uk:Майдан Свободи (Харків)"
+  }
+},
+{
+  "type": "way",
+  "id": 826810116,
+  "center": {
+    "lat": 50.0057322,
+    "lon": 36.2291225
+  },
+  "tags": {
+    "amenity": "fountain",
+    "description": "\"Сухий\" фонтан діаметром 36 метрів, який є найбільшим фонтаном в Україні. Проект і виконання виконаний італійськими майстрами.",
+    "drinking_water": "no",
+    "fountain": "splash_pad",
+    "height": "8",
+    "image": "https://picua.org/images/2019/04/18/28c5d1d79352b957a4b2259497b2a21b.jpg",
+    "lit": "yes",
+    "name": "\"Сухий\" фонтан",
+    "name:en": "\"Dry\" fountain",
+    "name:ru": "\"Сухой\" фонтан",
+    "name:uk": "\"Сухий\" фонтан",
+    "start_date": "2020-08-23"
+  }
+},
+{
+  "type": "way",
+  "id": 887876793,
+  "center": {
+    "lat": 50.0042482,
+    "lon": 36.2258054
+  },
+  "tags": {
+    "barrier": "fence",
+    "name": "Примати",
+    "name:en": "Primate",
+    "name:ru": "Приматы",
+    "name:uk": "Примати"
+  }
+},
+{
+  "type": "way",
+  "id": 887876794,
+  "center": {
+    "lat": 50.0038761,
+    "lon": 36.2260422
+  },
+  "tags": {
+    "barrier": "fence",
+    "name": "Примати",
+    "name:ru": "Приматы",
+    "name:uk": "Примати"
+  }
+},
+{
+  "type": "way",
+  "id": 887876795,
+  "center": {
+    "lat": 50.0038136,
+    "lon": 36.2250691
+  },
+  "tags": {
+    "barrier": "fence",
+    "name": "Примати",
+    "name:uk": "Примати"
+  }
+},
+{
+  "type": "way",
+  "id": 887876796,
+  "center": {
+    "lat": 50.0043970,
+    "lon": 36.2250942
+  },
+  "tags": {
+    "building": "retail",
+    "building:colour": "#89887d",
+    "building:levels": "1",
+    "levels": "1",
+    "name": "Магазин сувенірів",
+    "name:ru": "Магазин сувениров",
+    "name:uk": "Магазин сувенірів",
+    "roof:colour": "#c8c5b4",
+    "roof:shape": "flat"
+  }
+},
+{
+  "type": "way",
+  "id": 887876798,
+  "center": {
+    "lat": 50.0043694,
+    "lon": 36.2248669
+  },
+  "tags": {
+    "barrier": "gate",
+    "name": "Північний вхід",
+    "name:uk": "Північний вхід"
+  }
+},
+{
+  "type": "way",
+  "id": 887876858,
+  "center": {
+    "lat": 50.0036640,
+    "lon": 36.2274138
+  },
+  "tags": {
+    "building": "civic",
+    "building:colour": "#a6a499",
+    "building:levels": "1",
+    "name": "Пінгвін Гумбольдта",
+    "name:en": "Humboldt penguin",
+    "name:ru": "Пингвин Гумбольдта",
+    "name:uk": "Пінгвін Гумбольдта",
+    "roof:colour": "#fff8e4",
+    "roof:shape": "flat"
+  }
+},
+{
+  "type": "way",
+  "id": 997367089,
+  "center": {
+    "lat": 50.0053639,
+    "lon": 36.2274745
+  },
+  "tags": {
+    "highway": "secondary",
+    "lanes": "2",
+    "maxspeed": "50",
+    "name": "Клочківський узвіз",
+    "name:en": "Klochkovskyi Uzviz",
+    "name:ru": "Клочковский спуск",
+    "name:uk": "Клочківський узвіз",
+    "old_name:en": "Pasionariyi Descent",
+    "old_name:ru": "Пассионарии спуск",
+    "old_name:uk": "Пасіонарії узвіз",
+    "sidewalk:both": "separate",
+    "surface": "asphalt",
+    "wikidata": "Q4438255"
+  }
+},
+{
+  "type": "way",
+  "id": 1001860424,
+  "center": {
+    "lat": 50.0042167,
+    "lon": 36.2223163
+  },
+  "tags": {
+    "cutting": "yes",
+    "embedded_rails": "tram",
+    "embedded_rails:lanes": "|tram|tram|",
+    "highway": "primary",
+    "incline": "up",
+    "lanes": "4",
+    "lit": "yes",
+    "maxspeed": "UA:urban",
+    "name": "Клочківський узвіз",
+    "name:en": "Klochkovskyi Uzviz",
+    "name:ru": "Клочковский спуск",
+    "name:uk": "Клочківський узвіз",
+    "old_name": "Пасіонарії узвіз",
+    "old_name:en": "Pasionariyi Descent",
+    "oneway": "no",
+    "parking:both": "no",
+    "sidewalk": "no",
+    "smoothness": "good",
+    "surface": "asphalt",
+    "surface:lanes": "asphalt|sett|sett|asphalt",
+    "wikidata": "Q4438255"
+  }
+},
+{
+  "type": "way",
+  "id": 1001860425,
+  "center": {
+    "lat": 50.0049640,
+    "lon": 36.2252561
+  },
+  "tags": {
+    "cutting": "yes",
+    "embedded_rails": "tram",
+    "embedded_rails:lanes": "|tram|tram|",
+    "highway": "primary",
+    "incline": "up",
+    "lanes": "4",
+    "lit": "yes",
+    "maxspeed": "UA:urban",
+    "name": "проспект Незалежності",
+    "name:en": "Nezalezhnosti avenue",
+    "name:etymology:wikidata": "Q11796287",
+    "name:pl": "prospekt Niezależnośći",
+    "name:ru": "проспект Независимости",
+    "name:uk": "проспект Незалежності",
+    "old_name": "Правди проспект",
+    "old_name:en": "Pravdy Avenue",
+    "old_name:uk": "Правди проспект",
+    "oneway": "no",
+    "sidewalk": "no",
+    "smoothness": "good",
+    "surface": "asphalt",
+    "surface:lanes": "asphalt|sett|sett|asphalt"
+  }
+},
+{
+  "type": "way",
+  "id": 1001860428,
+  "center": {
+    "lat": 50.0051410,
+    "lon": 36.2264615
+  },
+  "tags": {
+    "cutting": "yes",
+    "highway": "secondary",
+    "incline": "up",
+    "lanes": "2",
+    "lit": "yes",
+    "maxspeed": "50",
+    "name": "Клочківський узвіз",
+    "name:en": "Klochkovskyi Uzviz",
+    "name:ru": "Клочковский спуск",
+    "name:uk": "Клочківський узвіз",
+    "old_name:en": "Pasionariyi Descent",
+    "old_name:ru": "Пассионарии спуск",
+    "old_name:uk": "Пасіонарії узвіз",
+    "sidewalk": "no",
+    "smoothness": "excellent",
+    "surface": "asphalt",
+    "wikidata": "Q4438255"
+  }
+},
+{
+  "type": "way",
+  "id": 1001860429,
+  "center": {
+    "lat": 50.0057034,
+    "lon": 36.2254687
+  },
+  "tags": {
+    "cutting": "yes",
+    "embedded_rails": "tram",
+    "embedded_rails:lanes": "|tram|tram|",
+    "highway": "primary",
+    "incline": "up",
+    "lanes": "4",
+    "lit": "yes",
+    "maxspeed": "UA:urban",
+    "name": "проспект Незалежності",
+    "name:en": "Nezalezhnosti avenue",
+    "name:etymology:wikidata": "Q11796287",
+    "name:pl": "prospekt Niezależnośći",
+    "name:ru": "проспект Независимости",
+    "name:uk": "проспект Незалежності",
+    "old_name": "Правди проспект",
+    "old_name:en": "Pravdy Avenue",
+    "old_name:uk": "Правди проспект",
+    "oneway": "no",
+    "sidewalk:left": "separate",
+    "sidewalk:right": "no",
+    "smoothness": "good",
+    "surface": "asphalt",
+    "surface:lanes": "asphalt|sett|sett|asphalt"
+  }
+},
+{
+  "type": "way",
+  "id": 1001860431,
+  "center": {
+    "lat": 50.0062919,
+    "lon": 36.2260620
+  },
+  "tags": {
+    "highway": "service",
+    "motor_vehicle": "no",
+    "name": "майдан Свободи",
+    "name:de": "Freiheitsplatz",
+    "name:en": "Freedom Square",
+    "name:es": "Plaza de la Libertad",
+    "name:etymology:wikidata": "Q2979",
+    "name:fr": "Place de la Liberté",
+    "name:it": "Piazza della Libertà",
+    "name:nl": "Vrijheidsplein",
+    "name:pl": "plac Wolności",
+    "name:ru": "площадь Свободы",
+    "name:uk": "майдан Свободи",
+    "surface": "asphalt",
+    "tunnel": "building_passage",
+    "wikidata": "Q961993",
+    "wikipedia": "uk:Майдан Свободи (Харків)"
+  }
+},
+{
+  "type": "way",
+  "id": 1001971987,
+  "center": {
+    "lat": 50.0089535,
+    "lon": 36.2361748
+  },
+  "tags": {
+    "embedded_rails": "tram",
+    "embedded_rails:lanes": "|tram|tram|",
+    "highway": "residential",
+    "lanes": "4",
+    "maxspeed": "UA:urban",
+    "name": "вулиця Трінклера",
+    "name:en": "Trinklera Street",
+    "name:etymology:wikidata": "Q4463126",
+    "name:ru": "Тринклера улица",
+    "name:uk": "вулиця Трінклера",
+    "oneway": "no",
+    "sidewalk:both": "separate",
+    "surface": "asphalt"
+  }
+},
+{
+  "type": "way",
+  "id": 1001971992,
+  "center": {
+    "lat": 50.0070360,
+    "lon": 36.2329371
+  },
+  "tags": {
+    "embedded_rails": "tram",
+    "embedded_rails:lanes": "||tram|tram||",
+    "highway": "primary",
+    "lanes": "6",
+    "lit": "yes",
+    "maxspeed": "UA:urban",
+    "name": "проспект Незалежності",
+    "name:en": "Nezalezhnosti avenue",
+    "name:etymology:wikidata": "Q11796287",
+    "name:pl": "prospekt Niezależnośći",
+    "name:ru": "проспект Независимости",
+    "name:uk": "проспект Незалежності",
+    "old_name": "Правди проспект",
+    "old_name:en": "Pravdy Avenue",
+    "old_name:uk": "Правди проспект",
+    "sidewalk:both": "separate",
+    "surface": "asphalt",
+    "trolley_wire": "yes"
+  }
+},
+{
+  "type": "way",
+  "id": 1276553325,
+  "center": {
+    "lat": 50.0187586,
+    "lon": 36.2331747
+  },
+  "tags": {
+    "electrified": "rail",
+    "frequency": "0",
+    "gauge": "1520",
+    "lanes:backward": "2",
+    "layer": "-4",
+    "name": "Олексіївська лінія",
+    "name:ru": "Алексеевская линия",
+    "name:uk": "Олексіївська лінія",
+    "oneway": "yes",
+    "operator": "Харківський метрополітен",
+    "railway": "subway",
+    "railway:track_ref": "I",
+    "traffic_signals:direction": "forward",
+    "tunnel": "yes",
+    "usage": "main",
+    "voltage": "750"
+  }
+},
+{
+  "type": "way",
+  "id": 1350896932,
+  "center": {
+    "lat": 50.0040431,
+    "lon": 36.2256933
+  },
+  "tags": {
+    "attraction": "animal",
+    "name": "Зона \"Планета мавп\"",
+    "name:en": "Zone \"Planet of the apes\"",
+    "name:uk": "Зона \"Планета мавп\""
+  }
+},
+{
+  "type": "way",
+  "id": 1350896936,
+  "center": {
+    "lat": 50.0036494,
+    "lon": 36.2246607
+  },
+  "tags": {
+    "attraction": "animal",
+    "name": "Птиці"
+  }
+},
+{
+  "type": "way",
+  "id": 1350896968,
+  "center": {
+    "lat": 50.0037991,
+    "lon": 36.2235795
+  },
+  "tags": {
+    "attraction": "animal",
+    "name": "Зона \"Королівство слонів\"",
+    "name:en": "Zone \"Kingdom of Elephants\"",
+    "name:uk": "Зона \"Королівство слонів\""
+  }
+},
+{
+  "type": "way",
+  "id": 1350907043,
+  "center": {
+    "lat": 50.0035389,
+    "lon": 36.2257391
+  },
+  "tags": {
+    "building": "civic",
+    "building:colour": "#a4877f",
+    "building:levels": "1",
+    "name": "Мари і капібари",
+    "name:en": "Maras and capybaras",
+    "name:ru": "Мары и капибары",
+    "name:uk": "Мари і капібари",
+    "roof:colour": "#c5cdc6",
+    "roof:shape": "flat"
+  }
+},
+{
+  "type": "way",
+  "id": 1350907044,
+  "center": {
+    "lat": 50.0032924,
+    "lon": 36.2250282
+  },
+  "tags": {
+    "building": "civic",
+    "building:colour": "#d6b66f",
+    "building:levels": "2",
+    "name": "Ігрунка звичайна, Капібара, Капуцин бурий та ін.",
+    "name:en": "Common toy, capybara, brown capuchin, etc.",
+    "name:ru": "Игрунка обычная, Капибара, Капуцин бурый и др.",
+    "name:uk": "Ігрунка звичайна, Капібара, Капуцин бурий та ін.",
+    "roof:colour": "#c2c0b1",
+    "roof:shape": "flat"
+  }
+},
+{
+  "type": "way",
+  "id": 1350907047,
+  "center": {
+    "lat": 50.0030041,
+    "lon": 36.2252218
+  },
+  "tags": {
+    "building": "civic",
+    "building:levels": "1",
+    "name": "Алігатор міссісіпський",
+    "roof:colour": "#9e9076",
+    "roof:levels": "0",
+    "roof:shape": "hipped"
+  }
+},
+{
+  "type": "way",
+  "id": 1350907060,
+  "center": {
+    "lat": 50.0033168,
+    "lon": 36.2265869
+  },
+  "tags": {
+    "building": "civic",
+    "building:colour": "#78733d",
+    "building:levels": "1",
+    "name": "Ара, фламінго рожевий, лебідь",
+    "name:en": "Macaw, pink flamingo, swan",
+    "name:uk": "Ара, фламінго рожевий, лебідь",
+    "roof:colour": "#bdc3b9",
+    "roof:shape": "flat"
+  }
+},
+{
+  "type": "way",
+  "id": 1350907068,
+  "center": {
+    "lat": 50.0032628,
+    "lon": 36.2262238
+  },
+  "tags": {
+    "landuse": "grass",
+    "name": "Рожеві фламінго",
+    "name:en": "Pink flamingos",
+    "name:ru": "Розовые фламинго",
+    "name:uk": "Рожеві фламінго"
+  }
+},
+{
+  "type": "way",
+  "id": 1350907073,
+  "center": {
+    "lat": 50.0035499,
+    "lon": 36.2262032
+  },
+  "tags": {
+    "landuse": "grass",
+    "name": "Журавель індійський",
+    "name:en": "Indian crane",
+    "name:ru": "Журавль индийский",
+    "name:uk": "Журавель індійський"
+  }
+},
+{
+  "type": "way",
+  "id": 1350907095,
+  "center": {
+    "lat": 50.0030063,
+    "lon": 36.2263368
+  },
+  "tags": {
+    "landuse": "grass",
+    "name": "Пекарі ошийниковий",
+    "name:en": "Collared peccary",
+    "name:ru": "Пекари ошейниковые",
+    "name:uk": "Пекарі ошийниковий"
+  }
+},
+{
+  "type": "way",
+  "id": 1350907103,
+  "center": {
+    "lat": 50.0032501,
+    "lon": 36.2258975
+  },
+  "tags": {
+    "attraction": "animal",
+    "name": "Зона \"Південна Америка\"",
+    "name:en": "Zone \"South America\"",
+    "name:uk": "Зона \"Південна Америка\""
+  }
+},
+{
+  "type": "way",
+  "id": 1350907104,
+  "center": {
+    "lat": 50.0032384,
+    "lon": 36.2258327
+  },
+  "tags": {
+    "attraction": "animal",
+    "name": "Авіарій",
+    "name:en": "Aviary",
+    "name:uk": "Авіарій"
+  }
+},
+{
+  "type": "way",
+  "id": 1350907105,
+  "center": {
+    "lat": 50.0037282,
+    "lon": 36.2271957
+  },
+  "tags": {
+    "attraction": "animal",
+    "name": "Зона \"Світ узбережжя\"",
+    "name:en": "Zone \"Coast World\"",
+    "name:ru": "Зона \"Мир побережья\"",
+    "name:uk": "Зона \"Світ узбережжя\""
+  }
+},
+{
+  "type": "way",
+  "id": 1350907106,
+  "center": {
+    "lat": 50.0034117,
+    "lon": 36.2243797
+  },
+  "tags": {
+    "landuse": "grass",
+    "name": "Ему",
+    "name:en": "Dromaius",
+    "name:ru": "Страусы Эму",
+    "name:uk": "Страуси Ему"
+  }
+},
+{
+  "type": "way",
+  "id": 1350936689,
+  "center": {
+    "lat": 50.0038136,
+    "lon": 36.2250691
+  },
+  "tags": {
+    "landuse": "grass",
+    "name": "Орангутан суматранський",
+    "name:ru": "Орангутан суматранский"
+  }
+},
+{
+  "type": "way",
+  "id": 1353976719,
+  "center": {
+    "lat": 50.0053749,
+    "lon": 36.2332380
+  },
+  "tags": {
+    "addr:housenumber": "7",
+    "addr:street": "майдан Свободи",
+    "building": "hotel",
+    "building:levels": "8",
+    "name": "Пам'ятка архітектури: Готель «Інтернаціонал» (нині готель «Харків», 1932—1935)",
+    "name:en": "Architectural monument: Hotel \"International\" (now Hotel \"Kharkiv\", 1932-1935)",
+    "name:uk": "Пам'ятка архітектури: Готель «Інтернаціонал» (нині готель «Харків», 1932—1935)",
+    "roof:levels": "0",
+    "roof:shape": "many",
+    "wheelchair": "limited"
+  }
+},
+{
+  "type": "way",
+  "id": 1388254856,
+  "center": {
+    "lat": 50.0029175,
+    "lon": 36.2247971
+  },
+  "tags": {
+    "landuse": "grass",
+    "name": "Лев",
+    "name:ru": "Лев",
+    "name:uk": "Лев"
+  }
+},
+{
+  "type": "way",
+  "id": 1388254857,
+  "center": {
+    "lat": 50.0028696,
+    "lon": 36.2243815
+  },
+  "tags": {
+    "landuse": "grass",
+    "name": "Лев",
+    "name:ru": "Лев",
+    "name:uk": "Лев"
+  }
+},
+{
+  "type": "way",
+  "id": 1409185792,
+  "center": {
+    "lat": 50.0064307,
+    "lon": 36.2344472
+  },
+  "tags": {
+    "highway": "primary",
+    "lanes": "4",
+    "lit": "yes",
+    "maxspeed": "UA:urban",
+    "name": "проспект Незалежності",
+    "name:en": "Nezalezhnosti avenue",
+    "name:etymology:wikidata": "Q11796287",
+    "name:pl": "prospekt Niezależnośći",
+    "name:ru": "проспект Независимости",
+    "name:uk": "проспект Незалежності",
+    "old_name": "Правди проспект",
+    "old_name:en": "Pravdy Avenue",
+    "old_name:uk": "Правди проспект",
+    "sidewalk:both": "separate",
+    "surface": "asphalt",
+    "trolley_wire": "yes"
+  }
+},
+{
+  "type": "way",
+  "id": 1409566283,
+  "center": {
+    "lat": 50.0063804,
+    "lon": 36.2256268
+  },
+  "tags": {
+    "highway": "primary",
+    "lanes": "2",
+    "lit": "yes",
+    "maxspeed": "50",
+    "name": "проспект Незалежності",
+    "name:en": "Nezalezhnosti avenue",
+    "name:etymology:wikidata": "Q11796287",
+    "name:pl": "prospekt Niezależnośći",
+    "name:ru": "проспект Независимости",
+    "name:uk": "проспект Незалежності",
+    "old_name": "Правди проспект",
+    "old_name:en": "Pravdy Avenue",
+    "old_name:uk": "Правди проспект",
+    "oneway": "no",
+    "sidewalk:both": "separate",
+    "smoothness": "good",
+    "surface": "asphalt"
+  }
+},
+{
+  "type": "way",
+  "id": 1449719204,
+  "center": {
+    "lat": 50.0025487,
+    "lon": 36.2303544
+  },
+  "tags": {
+    "addr:housenumber": "4",
+    "addr:street": "майдан Свободи",
+    "amenity": "university",
+    "education": "university",
+    "email": "sky@astron.kharkov.ua",
+    "name": "Інститут астрономії Харківського національного університету ім. В. Н. Каразіна",
+    "name:en": "Institute of Astronomy of V. N. Karazin Kharkiv National University",
+    "name:uk": "Інститут астрономії Харківського національного університету ім. В. Н. Каразіна",
+    "website": "http://uk.astron.kharkov.ua/"
+  }
+},
+{
+  "type": "way",
+  "id": 1449719205,
+  "center": {
+    "lat": 50.0028518,
+    "lon": 36.2287130
+  },
+  "tags": {
+    "leisure": "sports_centre",
+    "name": "Спорткомплекс ХНУ ім. В. Н. Каразіна"
+  }
+},
+{
+  "type": "way",
+  "id": 1459557794,
+  "center": {
+    "lat": 50.0064175,
+    "lon": 36.2250710
+  },
+  "tags": {
+    "building": "yes",
+    "name": "Кисет",
+    "shop": "kiosk"
+  }
+},
+{
+  "type": "way",
+  "id": 1491088575,
+  "center": {
+    "lat": 50.0032389,
+    "lon": 36.2245003
+  },
+  "tags": {
+    "name": "Мартишка зелена",
+    "name:en": "Green monkey",
+    "name:ru": "Мартышка зелёная",
+    "name:uk": "Мартишка зелена",
+    "natural": "grassland"
+  }
+},
+{
+  "type": "way",
+  "id": 1524719619,
+  "center": {
+    "lat": 50.0066786,
+    "lon": 36.2250978
+  },
+  "tags": {
+    "highway": "primary",
+    "lanes": "3",
+    "lit": "yes",
+    "maxspeed": "50",
+    "name": "проспект Незалежності",
+    "name:en": "Nezalezhnosti avenue",
+    "name:etymology:wikidata": "Q11796287",
+    "name:pl": "prospekt Niezależnośći",
+    "name:ru": "проспект Независимости",
+    "name:uk": "проспект Незалежності",
+    "old_name": "Правди проспект",
+    "old_name:en": "Pravdy Avenue",
+    "old_name:uk": "Правди проспект",
+    "oneway": "yes",
+    "sidewalk:left": "no",
+    "sidewalk:right": "separate",
+    "smoothness": "good",
+    "source:maxspeed": "UA:urban",
+    "surface": "asphalt",
+    "turn:lanes": "left|through|right"
+  }
+},
+{
+  "type": "way",
+  "id": 1537532724,
+  "center": {
+    "lat": 50.0064572,
+    "lon": 36.2252885
+  },
+  "tags": {
+    "highway": "primary",
+    "lanes": "1",
+    "maxspeed": "50",
+    "name": "вулиця Юри Зойфера",
+    "name:en": "Yury Zoyfera Street",
+    "name:etymology:wikidata": "Q45267",
+    "name:ru": "улица Юры Зойфера",
+    "name:uk": "вулиця Юри Зойфера",
+    "old_name": "Анрі Барбюса вулиця",
+    "oneway": "yes",
+    "sidewalk:both": "separate",
+    "smoothness": "good",
+    "surface": "asphalt"
+  }
+},
+{
+  "type": "way",
+  "id": 1537532726,
+  "center": {
+    "lat": 50.0064770,
+    "lon": 36.2251404
+  },
+  "tags": {
+    "highway": "primary",
+    "lanes": "1",
+    "maxspeed": "50",
+    "name": "вулиця Юри Зойфера",
+    "name:en": "Yury Zoyfera Street",
+    "name:etymology:wikidata": "Q45267",
+    "name:ru": "улица Юры Зойфера",
+    "name:uk": "вулиця Юри Зойфера",
+    "old_name": "Анрі Барбюса вулиця",
+    "oneway": "yes",
+    "sidewalk:both": "separate",
+    "smoothness": "good",
+    "surface": "asphalt"
+  }
+},
+{
+  "type": "way",
+  "id": 1537532727,
+  "center": {
+    "lat": 50.0064325,
+    "lon": 36.2253001
+  },
+  "tags": {
+    "highway": "primary",
+    "lanes": "2",
+    "maxspeed": "50",
+    "name": "вулиця Юри Зойфера",
+    "name:en": "Yury Zoyfera Street",
+    "name:etymology:wikidata": "Q45267",
+    "name:ru": "улица Юры Зойфера",
+    "name:uk": "вулиця Юри Зойфера",
+    "old_name": "Анрі Барбюса вулиця",
+    "oneway": "yes",
+    "sidewalk:both": "separate",
+    "smoothness": "good",
+    "surface": "asphalt",
+    "turn:lanes": "left;through|right"
+  }
+},
+{
+  "type": "way",
+  "id": 1537532728,
+  "center": {
+    "lat": 50.0063341,
+    "lon": 36.2258555
+  },
+  "tags": {
+    "highway": "service",
+    "living_street": "yes",
+    "motor_vehicle": "no",
+    "name": "майдан Свободи",
+    "name:de": "Freiheitsplatz",
+    "name:en": "Freedom Square",
+    "name:es": "Plaza de la Libertad",
+    "name:etymology:wikidata": "Q2979",
+    "name:fr": "Place de la Liberté",
+    "name:it": "Piazza della Libertà",
+    "name:nl": "Vrijheidsplein",
+    "name:pl": "plac Wolności",
+    "name:ru": "площадь Свободы",
+    "name:uk": "майдан Свободи",
+    "oneway": "no",
+    "surface": "asphalt",
+    "wikidata": "Q961993",
+    "wikipedia": "uk:Майдан Свободи (Харків)"
+  }
+},
+{
+  "type": "way",
+  "id": 1537532729,
+  "center": {
+    "lat": 50.0063494,
+    "lon": 36.2255536
+  },
+  "tags": {
+    "cutting": "yes",
+    "embedded_rails": "tram",
+    "embedded_rails:lanes": "|tram|tram|",
+    "highway": "primary",
+    "incline": "up",
+    "lanes": "4",
+    "lit": "yes",
+    "maxspeed": "UA:urban",
+    "name": "проспект Незалежності",
+    "name:en": "Nezalezhnosti avenue",
+    "name:etymology:wikidata": "Q11796287",
+    "name:pl": "prospekt Niezależnośći",
+    "name:ru": "проспект Независимости",
+    "name:uk": "проспект Незалежності",
+    "old_name": "Правди проспект",
+    "old_name:en": "Pravdy Avenue",
+    "old_name:uk": "Правди проспект",
+    "oneway": "no",
+    "sidewalk:left": "separate",
+    "sidewalk:right": "no",
+    "smoothness": "good",
+    "surface": "asphalt",
+    "surface:lanes": "asphalt|sett|sett|asphalt"
+  }
+},
+{
+  "type": "way",
+  "id": 1584489947,
+  "center": {
+    "lat": 49.9979362,
+    "lon": 36.2325394
+  },
+  "tags": {
+    "electrified": "rail",
+    "frequency": "0",
+    "gauge": "1520",
+    "layer": "-2",
+    "name": "Салтівська лінія",
+    "name:en": "Saltivska line",
+    "name:ru": "Салтовская линия",
+    "name:uk": "Салтівська лінія",
+    "oneway": "-1",
+    "operator": "Харківський метрополітен",
+    "railway": "subway",
+    "railway:track_ref": "I",
+    "tunnel": "yes",
+    "usage": "main",
+    "voltage": "750",
+    "wikidata": "Q2332390",
+    "wikipedia": "uk:Салтівська лінія"
+  }
+},
+{
+  "type": "way",
+  "id": 1595105722,
+  "center": {
+    "lat": 50.0064721,
+    "lon": 36.2333266
+  },
+  "tags": {
+    "highway": "tertiary",
+    "lanes": "2",
+    "maxspeed": "UA:urban",
+    "name": "вулиця Трінклера",
+    "name:en": "Trinklera Street",
+    "name:etymology:wikidata": "Q4463126",
+    "name:ru": "Тринклера улица",
+    "name:uk": "вулиця Трінклера",
+    "sidewalk:both": "separate",
+    "surface": "asphalt",
+    "trolley_wire": "yes"
+  }
+},
+{
+  "type": "way",
+  "id": 1595105727,
+  "center": {
+    "lat": 50.0054894,
+    "lon": 36.2313169
+  },
+  "tags": {
+    "highway": "secondary",
+    "lane_markings": "no",
+    "name": "майдан Свободи",
+    "name:en": "Svobody Square",
+    "name:etymology:wikidata": "Q2979",
+    "name:pl": "plac Wolności",
+    "name:ru": "площадь Свободы",
+    "name:uk": "майдан Свободи",
+    "smoothness": "intermediate",
+    "surface": "sett",
+    "trolley_wire": "yes",
+    "wikidata": "Q961993",
+    "wikipedia": "uk:Майдан Свободи (Харків)"
+  }
+},
+{
+  "type": "relation",
+  "id": 132299,
+  "center": {
+    "lat": 50.0043351,
+    "lon": 36.2278228
+  },
+  "tags": {
+    "addr:housenumber": "4",
+    "addr:postcode": "61022",
+    "addr:street": "майдан Свободи",
+    "alt_name": "Дім Проектів",
+    "amenity": "university",
+    "building": "university",
+    "building:levels": "12",
+    "name": "Головний корпус",
+    "name:de": "Nationale W.-N.-Karasin-Universität Charkiw - Hauptgebäude",
+    "name:en": "V. N. Karazin Kharkiv National University - Main Building",
+    "name:uk": "Головний корпус",
+    "roof:shape": "flat",
+    "start_date": "1933",
+    "type": "multipolygon",
+    "wikidata": "Q12103269",
+    "wikipedia": "uk:Дім Проєктів"
+  }
+},
+{
+  "type": "relation",
+  "id": 136212,
+  "center": {
+    "lat": 50.0070823,
+    "lon": 36.2305831
+  },
+  "tags": {
+    "addr:housenumber": "6",
+    "addr:street": "майдан Свободи",
+    "alt_name": "Дім Кооперації",
+    "building": "university",
+    "building:levels": "12",
+    "name": "Харківський національний університет імені В. Н. Каразіна - Північний корпус",
+    "name:en": "V. N. Karazin Kharkiv National University - North Building",
+    "name:uk": "Харківський національний університет імені В. Н. Каразіна - Північний корпус",
+    "type": "multipolygon",
+    "wikidata": "Q12103267",
+    "wikipedia": "uk:Дім Кооперації"
+  }
+},
+{
+  "type": "relation",
+  "id": 303008,
+  "center": {
+    "lat": 50.0077435,
+    "lon": 36.2819672
+  },
+  "tags": {
+    "colour": "blue",
+    "distance": "10.2",
+    "from": "Історичний музей",
+    "name": "Метро Салтівська лінія: Історичний музей → Салтівська",
+    "name:en": "Metro Saltivska line: Istorychnyi muzei → Saltivska",
+    "name:ru": "Метро Салтовская линия: Исторический музей → Салтовская",
+    "name:uk": "Метро Салтівська лінія: Історичний музей → Салтівська",
+    "operator": "Харківський метрополітен",
+    "public_transport:version": "2",
+    "ref": "2 Салтівська",
+    "route": "subway",
+    "to": "Салтівська",
+    "type": "route",
+    "wikidata": "Q2332390",
+    "wikipedia": "uk:Салтівська лінія"
+  }
+},
+{
+  "type": "relation",
+  "id": 1558381,
+  "center": {
+    "lat": 50.0248575,
+    "lon": 36.2229074
+  },
+  "tags": {
+    "name": "проспект Науки",
+    "name:uk": "проспект Науки",
+    "old_name:ru": "Ленина проспект",
+    "street:id": "1008",
+    "type": "associatedStreet"
+  }
+},
+{
+  "type": "relation",
+  "id": 1558382,
+  "center": {
+    "lat": 50.0065269,
+    "lon": 36.2271295
+  },
+  "tags": {
+    "addr:housenumber": "5",
+    "building": "public",
+    "building:architecture": "constructivism",
+    "building:colour": "#c6c6c6",
+    "building:levels": "0",
+    "name": "Держпром",
+    "name:de": "Derschprom",
+    "name:en": "Derzhprom",
+    "name:es": "Derzhprom",
+    "name:uk": "Держпром",
+    "roof:shape": "flat",
+    "type": "multipolygon",
+    "wikidata": "Q1975624",
+    "wikipedia": "uk:Держпром"
+  }
+},
+{
+  "type": "relation",
+  "id": 1714945,
+  "center": {
+    "lat": 50.0073540,
+    "lon": 36.2298919
+  },
+  "tags": {
+    "name": "проспект Незалежності",
+    "name:en": "Nezalezhnosti avenue",
+    "name:pl": "prospekt Niezależnośći",
+    "name:uk": "проспект Незалежності",
+    "old_name": "Правди проспект",
+    "old_name:en": "Pravdy Avenue",
+    "old_name:uk": "Правди проспект",
+    "street:id": "1426",
+    "type": "associatedStreet"
+  }
+},
+{
+  "type": "relation",
+  "id": 1766292,
+  "center": {
+    "lat": 50.0077642,
+    "lon": 36.2818488
+  },
+  "tags": {
+    "colour": "blue",
+    "from": "Салтівська",
+    "name": "Метро Салтівська лінія: Салтівська → Історичний музей",
+    "name:en": "Metro Saltivska line: Saltivska → Istorychnyi muzei",
+    "name:ru": "Метро Салтовская линия: Салтовская → Исторический музей",
+    "name:uk": "Метро Салтівська лінія:Салтівська → Історичний музей",
+    "operator": "Харківський метрополітен",
+    "public_transport:version": "2",
+    "ref": "2 Салтівська",
+    "route": "subway",
+    "to": "Історичний музей",
+    "type": "route",
+    "wikidata": "Q2332390",
+    "wikipedia": "uk:Салтівська лінія"
+  }
+},
+{
+  "type": "relation",
+  "id": 1766464,
+  "center": {
+    "lat": 50.0106927,
+    "lon": 36.2430636
+  },
+  "tags": {
+    "name": "Сумська вулиця",
+    "name:en": "Sumska Street",
+    "name:uk": "Сумська вулиця",
+    "old_name": "Карла Лібкнехта",
+    "street:id": "1706",
+    "type": "associatedStreet",
+    "wikidata": "Q4446038",
+    "wikipedia": "uk:Сумська вулиця (Харків)"
+  }
+},
+{
+  "type": "relation",
+  "id": 1769489,
+  "center": {
+    "lat": 50.0144385,
+    "lon": 36.2395826
+  },
+  "tags": {
+    "distance": "6,68",
+    "from": "Центральний Парк",
+    "interval": "15-20",
+    "name": "Трамвай №12: Центральний Парк → Вокзал «Харків-Пасажирський»",
+    "name:uk": "Трамвай №12: Центральний Парк → Вокзал «Харків-Пасажирський»",
+    "opening_hours": "06:00-20:15",
+    "operator": "КП \"Жовтневе трамвайне депо\";КП \"Салтівське трамвайне депо\"",
+    "public_transport:version": "2",
+    "ref": "12",
+    "route": "tram",
+    "to": "Вокзал «Харків-Пасажирський»",
+    "type": "route",
+    "wheelchair": "limited"
+  }
+},
+{
+  "type": "relation",
+  "id": 1769490,
+  "center": {
+    "lat": 50.0142905,
+    "lon": 36.2398599
+  },
+  "tags": {
+    "distance": "6,68",
+    "from": "Вокзал «Харків-Пасажирський",
+    "interval": "15-20",
+    "name": "Трамвай №12: Вокзал «Харків-Пасажирський» → Центральний Парк",
+    "name:uk": "Трамвай №12: Вокзал «Харків-Пасажирський» → Центральний Парк",
+    "opening_hours": "06:00-20:15",
+    "operator": "КП \"Жовтневе трамвайне депо\";КП \"Салтівське трамвайне депо\"",
+    "public_transport:version": "2",
+    "ref": "12",
+    "route": "tram",
+    "to": "Центральний Парк",
+    "type": "route",
+    "wheelchair": "limited"
+  }
+},
+{
+  "type": "relation",
+  "id": 2079658,
+  "center": {
+    "lat": 50.0052452,
+    "lon": 36.2317650
+  },
+  "tags": {
+    "name": "майдан Свободи",
+    "name:en": "Svobody Square",
+    "name:he": "כיכר החירות",
+    "name:ru": "площадь Свободы",
+    "name:uk": "майдан Свободи",
+    "old_name": "майдан Дзержинського",
+    "old_name:en": "Maidan Dzerzhynskoho",
+    "place": "square",
+    "type": "multipolygon",
+    "wikidata": "Q961993",
+    "wikipedia": "uk:Майдан Свободи (Харків)"
+  }
+},
+{
+  "type": "relation",
+  "id": 2450073,
+  "center": {
+    "lat": 50.0067920,
+    "lon": 36.2233827
+  },
+  "tags": {
+    "addr:street": "вулиця Юри Зойфера",
+    "name": "вулиця Юри Зойфера",
+    "name:uk": "вулиця Юри Зойфера",
+    "old_name": "Анрі Барбюса вулиця",
+    "street:id": "297",
+    "type": "associatedStreet"
+  }
+},
+{
+  "type": "relation",
+  "id": 2450233,
+  "center": {
+    "lat": 50.0040240,
+    "lon": 36.2229014
+  },
+  "tags": {
+    "name": "Клочківський узвіз",
+    "name:uk": "Клочківський узвіз",
+    "old_name": "Пасіонарії узвіз",
+    "street:id": "1324",
+    "type": "associatedStreet"
+  }
+},
+{
+  "type": "relation",
+  "id": 2450270,
+  "center": {
+    "lat": 50.0056764,
+    "lon": 36.2308087
+  },
+  "tags": {
+    "name": "майдан Свободи",
+    "name:pl": "plac Wolności",
+    "name:uk": "майдан Свободи",
+    "street:id": "1569",
+    "type": "associatedStreet"
+  }
+},
+{
+  "type": "relation",
+  "id": 2450303,
+  "center": {
+    "lat": 50.0094159,
+    "lon": 36.2367215
+  },
+  "tags": {
+    "name": "вулиця Трінклера",
+    "name:ru": "улица Тринклера",
+    "name:uk": "вулиця Трінклера",
+    "ref": "4158",
+    "street:id": "1774",
+    "type": "associatedStreet"
+  }
+},
+{
+  "type": "relation",
+  "id": 2734254,
+  "center": {
+    "lat": 50.0293670,
+    "lon": 36.2568411
+  },
+  "tags": {
+    "from": "Астрономічна вулиця",
+    "name": "Автобус 33е: Астрономічна вулиця - Держпром",
+    "name:uk": "Автобус 33е: Астрономічна вулиця - Держпром",
+    "public_transport:version": "2",
+    "ref": "33е",
+    "route": "bus",
+    "to": "Держпром",
+    "type": "route"
+  }
+},
+{
+  "type": "relation",
+  "id": 2758859,
+  "center": {
+    "lat": 50.0369374,
+    "lon": 36.2475758
+  },
+  "tags": {
+    "distance": "15,26",
+    "from": "Проспект Жуковського",
+    "interval": "15-25",
+    "name": "Тролейбус №2: Проспект Жуковського → Проспект Перемоги",
+    "name:en": "Trolleybus No. 2: Zhukovskoho Avenue → Peremohy Avenue",
+    "name:ru": "Троллейбус №2: Проспект Жуковского → Проспект Победы",
+    "name:uk": "Тролейбус №2: Проспект Жуковського → Проспект Перемоги",
+    "opening_hours": "06:00-21:35",
+    "public_transport:version": "2",
+    "ref": "2",
+    "route": "trolleybus",
+    "to": "Проспект Перемоги",
+    "type": "route",
+    "wheelchair": "yes"
+  }
+},
+{
+  "type": "relation",
+  "id": 3391380,
+  "center": {
+    "lat": 50.0303479,
+    "lon": 36.2644708
+  },
+  "tags": {
+    "from": "станція метро \"Університет\"",
+    "name": "Автобус 65е: Ст. м. \"Університет\" (пр. Правди) - Селище. Жуковского",
+    "name:uk": "Автобус 65е: Ст. м. \"Університет\" (пр. Правди) - Селище. Жуковского",
+    "public_transport:version": "2",
+    "ref": "65е",
+    "route": "bus",
+    "to": "Жуковського селище",
+    "type": "route"
+  }
+},
+{
+  "type": "relation",
+  "id": 6203190,
+  "center": {
+    "lat": 49.9962373,
+    "lon": 36.1918397
+  },
+  "tags": {
+    "from": "Слави проспект",
+    "name": "Автобус 270е \"Слави проспект-станція метро Держпром\"",
+    "name:uk": "Автобус 270е \"Слави проспект-станція метро Держпром\"",
+    "public_transport:version": "2",
+    "ref": "270е",
+    "route": "bus",
+    "to": "станція метро Держпром",
+    "type": "route"
+  }
+},
+{
+  "type": "relation",
+  "id": 6203192,
+  "center": {
+    "lat": 49.9962373,
+    "lon": 36.1920052
+  },
+  "tags": {
+    "from": "станція метро Держпром",
+    "name": "Автобус 270е \"Слави проспект-станція метро Держпром\"",
+    "name:uk": "Автобус 270е \"Слави проспект-станція метро Держпром\"",
+    "public_transport:version": "2",
+    "ref": "270е",
+    "route": "bus",
+    "to": "Слави проспект",
+    "type": "route"
+  }
+},
+{
+  "type": "relation",
+  "id": 7626569,
+  "center": {
+    "lat": 50.0045548,
+    "lon": 36.2341976
+  },
+  "tags": {
+    "name": "Університет",
+    "name:de": "Universität",
+    "name:en": "University",
+    "name:uk": "Університет",
+    "public_transport": "stop_area",
+    "type": "public_transport"
+  }
+},
+{
+  "type": "relation",
+  "id": 8848244,
+  "center": {
+    "lat": 50.0243208,
+    "lon": 36.2330294
+  },
+  "tags": {
+    "distance": "6,76",
+    "from": "Лікарня швидкої та невідкладної допомоги",
+    "interval": "58",
+    "name": "Тролейбус №18: Лікарня швидкої та невідкладної допомоги → Станція метро \"Держпром\"",
+    "name:en": "Trolleybus No. 18: Emergency and Urgent Care Hospital → Derzhprom Metro Station",
+    "name:ru": "Троллейбус №18: Больница скорой и неотложной помощи → Станция метро \"Госпром\"",
+    "name:uk": "Тролейбус №18: Лікарня швидкої та невідкладної допомоги → Станція метро \"Держпром\"",
+    "opening_hours": "07:00-16:40",
+    "operator": "КП \"Тролейбусне депо №2\";КП \"Тролейбусне депо №3\"",
+    "public_transport:version": "2",
+    "ref": "18",
+    "route": "trolleybus",
+    "to": "Станція метро \"Держпром\"",
+    "type": "route",
+    "wheelchair": "yes"
+  }
+},
+{
+  "type": "relation",
+  "id": 10300859,
+  "center": {
+    "lat": 50.0368862,
+    "lon": 36.2474521
+  },
+  "tags": {
+    "distance": "15,26",
+    "from": "Проспект Перемоги",
+    "interval": "15-25",
+    "name": "Троллейбус №2: Проспект Перемоги → Проспект Жуковського",
+    "name:en": "Trolleybus No. 2: Permohy Avenue → Zhukovskoho Avenue",
+    "name:ru": "Троллейбус №2: Проспект Победы → Проспект Жуковского",
+    "name:uk": "Троллейбус №2: Проспект Перемоги → Проспект Жуковського",
+    "opening_hours": "06:00-21:35",
+    "operator": "КП \"Тролейбусне депо №3\"",
+    "public_transport:version": "2",
+    "ref": "2",
+    "route": "trolleybus",
+    "to": "Проспект Жуковського",
+    "type": "route",
+    "wheelchair": "yes"
+  }
+},
+{
+  "type": "relation",
+  "id": 10383471,
+  "center": {
+    "lat": 50.0057103,
+    "lon": 36.2290504
+  },
+  "tags": {
+    "addr:housenumber": "4",
+    "addr:postcode": "61022",
+    "addr:street": "майдан Свободи",
+    "amenity": "university",
+    "education": "university",
+    "name": "Харківський національний університет імені В. Н. Каразіна",
+    "name:az": "V.N.Karazin adına Xarkov Milli Universiteti",
+    "name:be": "Харкаўскі нацыянальны ўніверсітэт імя В. Н. Каразіна",
+    "name:bg": "Харковският национален университет Василий Каразин",
+    "name:cs": "Charkov National University of Karazin",
+    "name:de": "Nationale Universität Charkiw „W. N. Karasin“",
+    "name:el": "Εθνικό Πανεπιστήμιο του Χάρκοβο που πήρε το όνομά του από τον Καραζίν",
+    "name:en": "V. N. Karazin Kharkiv National University",
+    "name:es": "Universidad Nacional Vasili Karazin de Járkov",
+    "name:et": "V. N. Karazini nimeline Harkivi Rahvuslik Ülikool",
+    "name:fi": "Harkovan kansallinen yliopisto nimetty Karazinin mukaan",
+    "name:fr": "Université nationale de Kharkiv",
+    "name:he": "האוניברסיטה הלאומית חרקוב",
+    "name:hy": "Վասիլի Կարազինի անվան Խարկովի ազգային համալսարան",
+    "name:it": "Università Nazionale Vasyl' Karazin di Charkiv",
+    "name:ja": "カラジンにちなんで名付けられたハリコフ国立大学",
+    "name:ka": "ქარაზინის სახელობის ხარკოვის ეროვნული უნივერსიტეტი",
+    "name:kk": "Каразин атындағы Харьков ұлттық университеті",
+    "name:ko": "카라진의 이름을 딴 하르키우 국립 대학교",
+    "name:lt": "Charkovo Nacionalinis Karazino universitetas",
+    "name:lv": "Harkovas nacionālā Karazina Universitāte",
+    "name:mn": "Каразины нэрэмжит Харьковын Үндэсний Их Сургууль",
+    "name:nl": "Universiteit van Charkov",
+    "name:no": "Kharkiv Nasjonale Universitet oppkalt Etter Karazin",
+    "name:pl": "Charkowski Uniwersytet Narodowy im. Wasyla Karazina",
+    "name:pt": "Universidade Nacional V. N. Karazin da Carcóvia",
+    "name:ro": "Universitatea Națională Kharkiv numită după Karazin",
+    "name:ru": "Харьковский национальный университет имени В.Н. Каразина",
+    "name:sv": "Kharkiv National University uppkallad efter Karazin",
+    "name:tg": "Донишгоҳи миллии харков Ба Номи Каразин",
+    "name:th": "มหาวิทยาลัยแห่งชาติคาร์คิฟตั้งชื่อตามคาราซิน",
+    "name:tr": "Kharkiv Karazin Ulusal Üniversitesi",
+    "name:uk": "Харківський національний університет імені В. Н. Каразіна",
+    "name:uz": "Karazin nomidagi Xarkov Milliy universiteti",
+    "name:zh": "哈尔科夫卡拉津国立大学",
+    "official_name": "Харківський національний університет імені Василя Назаровича Каразіна",
+    "short_name": "ХНУ",
+    "type": "multipolygon",
+    "website": "https://karazin.ua/",
+    "wikidata": "Q1458695",
+    "wikipedia": "uk:Харківський національний університет імені В. Н. Каразіна"
+  }
+},
+{
+  "type": "relation",
+  "id": 10477954,
+  "center": {
+    "lat": 50.0150819,
+    "lon": 36.2343122
+  },
+  "tags": {
+    "from": "майдан Конституції",
+    "name": "Автобус 20е: майдан Конституції - Лікарня швидкої допомоги",
+    "name:uk": "Автобус 20е: майдан Конституції - Лікарня швидкої допомоги",
+    "network": "Міський громадський транспорт",
+    "operator": "ТОВ \"Укравтотранс плюс\"",
+    "public_transport:version": "2",
+    "ref": "20е",
+    "route": "bus",
+    "to": "Лікарня швидкої допомоги",
+    "type": "route"
+  }
+},
+{
+  "type": "relation",
+  "id": 10477955,
+  "center": {
+    "lat": 50.0151314,
+    "lon": 36.2342426
+  },
+  "tags": {
+    "from": "Лікарня швидкої допомоги",
+    "name": "Автобус 20е: Лікарня швидкої допомоги- майдан Конституції",
+    "name:uk": "Автобус 20е: Лікарня швидкої допомоги- майдан Конституції",
+    "network": "Міський громадський транспорт",
+    "operator": "ТОВ \"Укравтотранс плюс\"",
+    "public_transport:version": "2",
+    "ref": "20е",
+    "route": "bus",
+    "to": "майдан Конституції",
+    "type": "route"
+  }
+},
+{
+  "type": "relation",
+  "id": 11304744,
+  "center": {
+    "lat": 50.0293068,
+    "lon": 36.2568508
+  },
+  "tags": {
+    "from": "Держпром",
+    "name": "Автобус 33е: Держпром - Астрономічна вулиця",
+    "name:uk": "Автобус 33е: Держпром - Астрономічна вулиця",
+    "public_transport:version": "2",
+    "ref": "33е",
+    "route": "bus",
+    "to": "Астрономічна вулиця",
+    "type": "route"
+  }
+},
+{
+  "type": "relation",
+  "id": 11363808,
+  "center": {
+    "lat": 50.0298315,
+    "lon": 36.2635559
+  },
+  "tags": {
+    "from": "Жуковського селище",
+    "name": "Автобус 65е: Жуковського селище - станція метро \"Університет\"",
+    "name:uk": "Автобус 65е: Жуковського селище - станція метро \"Університет\"",
+    "public_transport:version": "2",
+    "ref": "65е",
+    "route": "bus",
+    "to": "станція метро \"Університет\"",
+    "type": "route"
+  }
+},
+{
+  "type": "relation",
+  "id": 12086545,
+  "center": {
+    "lat": 50.0030686,
+    "lon": 36.2239679
+  },
+  "tags": {
+    "name": "Ставок з чорним лебедем",
+    "name:en": "A pond with a black swan",
+    "name:ru": "Пруд с чёрным лебедем",
+    "name:uk": "Ставок з чорним лебедем",
+    "natural": "water",
+    "type": "multipolygon"
+  }
+},
+{
+  "type": "relation",
+  "id": 13415086,
+  "center": {
+    "lat": 50.0290368,
+    "lon": 36.2124239
+  },
+  "tags": {
+    "name": "217",
+    "name:uk": "217",
+    "ref": "217",
+    "route": "bus",
+    "type": "route"
+  }
+},
+{
+  "type": "relation",
+  "id": 13415103,
+  "center": {
+    "lat": 50.0274821,
+    "lon": 36.2121687
+  },
+  "tags": {
+    "name": "245",
+    "name:uk": "245",
+    "ref": "245",
+    "route": "bus",
+    "type": "route"
+  }
+},
+{
+  "type": "relation",
+  "id": 13420192,
+  "center": {
+    "lat": 50.0179909,
+    "lon": 36.2925608
+  },
+  "tags": {
+    "name": "215",
+    "name:uk": "215",
+    "ref": "215",
+    "route": "bus",
+    "type": "route"
+  }
+},
+{
+  "type": "relation",
+  "id": 18546207,
+  "center": {
+    "lat": 50.0031534,
+    "lon": 36.2256292
+  },
+  "tags": {
+    "landuse": "grass",
+    "name": "Мартин, капібара, червоновуха прісноводна черепаха, лелека білий, чапля сіра",
+    "name:en": "Martin, capybara, red-eared freshwater turtle, white stork, gray heron",
+    "name:ru": "Мартин, капибара, красноухая пресноводная черепаха, аист белый, цапля серая",
+    "name:uk": "Мартин, капібара, червоновуха прісноводна черепаха, лелека білий, чапля сіра",
+    "type": "multipolygon"
+  }
+},
+{
+  "type": "relation",
+  "id": 19742230,
+  "center": {
+    "lat": 50.0026810,
+    "lon": 36.2252850
+  },
+  "tags": {
+    "barrier": "fence",
+    "fee": "no",
+    "name": "Харківський зоопарк",
+    "name:en": "Kharkiv Zoo",
+    "name:ru": "Харьковский зоопарк",
+    "name:uk": "Харківський зоопарк",
+    "opening_hours": "Tu-Su 09:00-17:00",
+    "tourism": "zoo",
+    "type": "multipolygon",
+    "website": "https://zoo.kharkov.ua/",
+    "wikidata": "Q4496313",
+    "wikipedia": "uk:Харківський зоопарк"
+  }
+},
+{
+  "type": "relation",
+  "id": 20770354,
+  "center": {
+    "lat": 50.0187586,
+    "lon": 36.2331747
+  },
+  "tags": {
+    "colour": "green",
+    "from": "Метробудівників",
+    "name": "Метро Олексіївська лінія: Метробудівників → Перемога",
+    "name:en": "Oleksiivska metro line: Metrobudivnykiv → Peremoha",
+    "name:ru": "Метро Алексеевская линия: Метростроителей → Победа",
+    "name:uk": "Метро Олексіївська лінія: Метробудівників → Перемога",
+    "operator": "Харківський метрополітен",
+    "public_transport:version": "2",
+    "ref": "3 Олексіївська",
+    "route": "subway",
+    "to": "Перемога",
+    "type": "route",
+    "wikidata": "Q2109890",
+    "wikipedia": "uk:Олексіївська лінія"
+  }
+},
+{
+  "type": "relation",
+  "id": 20770355,
+  "center": {
+    "lat": 50.0186868,
+    "lon": 36.2331272
+  },
+  "tags": {
+    "colour": "green",
+    "from": "Перемога",
+    "name": "Метро Олексіївська лінія: Перемога → Метробудівників",
+    "name:en": "Oleksiivska metro line: Peremoha → Metrobudivnykiv",
+    "name:ru": "Метро Алексеевская линия: Победа → Метростроителей",
+    "name:uk": "Метро Олексіївська лінія: Перемога → Метробудівників",
+    "network": "Харківський метрополітен",
+    "operator": "Харківський метрополітен",
+    "public_transport:version": "2",
+    "ref": "3 Олексіївська",
+    "route": "subway",
+    "to": "Метробудівників",
+    "type": "route",
+    "wikidata": "Q2109890",
+    "wikipedia": "uk:Олексіївська лінія"
+  }
+},
+{
+  "type": "relation",
+  "id": 21213369,
+  "center": {
+    "lat": 50.0052357,
+    "lon": 36.2320283
+  },
+  "tags": {
+    "name": "Держпром",
+    "name:en": "Derzhprom",
+    "name:uk": "Держпром",
+    "public_transport": "stop_area",
+    "type": "public_transport"
+  }
+},
+{
+  "type": "relation",
+  "id": 21839263,
+  "center": {
+    "lat": 49.9938313,
+    "lon": 36.2399011
+  },
+  "tags": {
+    "distance": "20,17",
+    "from": "Проспект Перемоги",
+    "interval": "20-30",
+    "name": "Тролейбус №58: Проспект Перемоги → Аеропорт",
+    "name:en": "Trolleybus No. 58: Peremohy Avenue → Airport",
+    "name:ru": "Троллейбус №58: Проспект Победы → Аэропорт",
+    "name:uk": "Тролейбус №58: Проспект Перемоги → Аеропорт",
+    "opening_hours": "06:30-19:30",
+    "operator": "КП \"Салтівське трамвайне депо\"",
+    "public_transport:version": "2",
+    "ref": "58",
+    "route": "trolleybus",
+    "to": "Аеропорт",
+    "type": "route",
+    "wheelchair": "yes"
+  }
+},
+{
+  "type": "relation",
+  "id": 21844493,
+  "center": {
+    "lat": 49.9939341,
+    "lon": 36.2402563
+  },
+  "tags": {
+    "distance": "20,17",
+    "from": "Аеропорт",
+    "interval": "20-30",
+    "name": "Тролейбус №58: Аеропорт → Проспект Перемоги",
+    "name:en": "Trolleybus No. 58: Airport → Peremohy Avenue",
+    "name:ru": "Троллейбус №58: Аэропорт → Проспект Победы",
+    "name:uk": "Тролейбус №58: Аеропорт → Проспект Перемоги",
+    "opening_hours": "06:30-19:30",
+    "operator": "КП \"Салтівське трамвайне депо\"",
+    "public_transport:version": "2",
+    "ref": "58",
+    "route": "trolleybus",
+    "to": "Проспект Перемоги",
+    "type": "route",
+    "wheelchair": "yes"
+  }
+},
+{
+  "type": "relation",
+  "id": 23122570,
+  "center": {
+    "lat": 50.0239217,
+    "lon": 36.2330990
+  },
+  "tags": {
+    "distance": "6,67",
+    "from": "Станція метро \"Держпром\"",
+    "interval": "58",
+    "name": "Тролейбус №18: Станція метро \"Держпром\" → Лікарня швидкої та невідкладної допомоги",
+    "name:en": "Trolleybus No. 18: \"Derzhprom\" Metro Station → Emergency and Urgent Care Hospital",
+    "name:ru": "Троллейбус №18: Станция метро \"Госпром\" → Больница скорой и неотложной помощи",
+    "name:uk": "Тролейбус №18: Станція метро \"Держпром\" → Лікарня швидкої та невідкладної допомоги",
+    "opening_hours": "07:00-16:40",
+    "operator": "КП \"Тролейбусне депо №2\";КП \"Тролейбусне депо №3\"",
+    "public_transport:version": "2",
+    "ref": "18",
+    "route": "trolleybus",
+    "to": "Лікарня швидкої та невідкладної допомоги",
+    "type": "route",
+    "wheelchair": "yes"
+  }
+}
+
+  ]
+}

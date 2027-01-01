@@ -1,0 +1,510 @@
+{
+ "groups": [
+  {
+   "name": "d_reveal",
+   "texture": null,
+   "baseColor": [
+    0.231,
+    0.239,
+    0.235,
+    1
+   ],
+   "metallic": 0.05,
+   "roughness": 0.92,
+   "emissive": [
+    0,
+    0,
+    0
+   ],
+   "emissiveStrength": 1,
+   "doubleSided": false,
+   "alphaClip": false,
+   "vertexCount": 85944,
+   "indexCount": 128916
+  },
+  {
+   "name": "d_win_3",
+   "texture": "derzhprom_d_win_3.png",
+   "baseColor": [
+    1.15,
+    1.18,
+    1.22,
+    1
+   ],
+   "metallic": 0,
+   "roughness": 0.25,
+   "emissive": [
+    0,
+    0,
+    0
+   ],
+   "emissiveStrength": 1,
+   "doubleSided": false,
+   "alphaClip": false,
+   "vertexCount": 10248,
+   "indexCount": 15372
+  },
+  {
+   "name": "d_trim",
+   "texture": "derzhprom_d_trim.png",
+   "baseColor": [
+    1,
+    1,
+    1,
+    1
+   ],
+   "metallic": 0.03,
+   "roughness": 0.84,
+   "emissive": [
+    0,
+    0,
+    0
+   ],
+   "emissiveStrength": 1,
+   "doubleSided": false,
+   "alphaClip": false,
+   "vertexCount": 95908,
+   "indexCount": 143868
+  },
+  {
+   "name": "d_win_7",
+   "texture": "derzhprom_d_win_7.png",
+   "baseColor": [
+    1.15,
+    1.18,
+    1.22,
+    1
+   ],
+   "metallic": 0,
+   "roughness": 0.25,
+   "emissive": [
+    0,
+    0,
+    0
+   ],
+   "emissiveStrength": 1,
+   "doubleSided": false,
+   "alphaClip": false,
+   "vertexCount": 11088,
+   "indexCount": 16632
+  },
+  {
+   "name": "d_win_0",
+   "texture": "derzhprom_d_win_0.png",
+   "baseColor": [
+    1.15,
+    1.18,
+    1.22,
+    1
+   ],
+   "metallic": 0,
+   "roughness": 0.25,
+   "emissive": [
+    0,
+    0,
+    0
+   ],
+   "emissiveStrength": 1,
+   "doubleSided": false,
+   "alphaClip": false,
+   "vertexCount": 9792,
+   "indexCount": 14688
+  },
+  {
+   "name": "d_win_4",
+   "texture": "derzhprom_d_win_4.png",
+   "baseColor": [
+    1.15,
+    1.18,
+    1.22,
+    1
+   ],
+   "metallic": 0,
+   "roughness": 0.25,
+   "emissive": [
+    0,
+    0,
+    0
+   ],
+   "emissiveStrength": 1,
+   "doubleSided": false,
+   "alphaClip": false,
+   "vertexCount": 11856,
+   "indexCount": 17784
+  },
+  {
+   "name": "d_win_5",
+   "texture": "derzhprom_d_win_5.png",
+   "baseColor": [
+    1.15,
+    1.18,
+    1.22,
+    1
+   ],
+   "metallic": 0,
+   "roughness": 0.25,
+   "emissive": [
+    0,
+    0,
+    0
+   ],
+   "emissiveStrength": 1,
+   "doubleSided": false,
+   "alphaClip": false,
+   "vertexCount": 10200,
+   "indexCount": 15300
+  },
+  {
+   "name": "d_win_1",
+   "texture": "derzhprom_d_win_1.png",
+   "baseColor": [
+    1.15,
+    1.18,
+    1.22,
+    1
+   ],
+   "metallic": 0,
+   "roughness": 0.25,
+   "emissive": [
+    0,
+    0,
+    0
+   ],
+   "emissiveStrength": 1,
+   "doubleSided": false,
+   "alphaClip": false,
+   "vertexCount": 10440,
+   "indexCount": 15660
+  },
+  {
+   "name": "d_win_6",
+   "texture": "derzhprom_d_win_6.png",
+   "baseColor": [
+    1.15,
+    1.18,
+    1.22,
+    1
+   ],
+   "metallic": 0,
+   "roughness": 0.25,
+   "emissive": [
+    0,
+    0,
+    0
+   ],
+   "emissiveStrength": 1,
+   "doubleSided": false,
+   "alphaClip": false,
+   "vertexCount": 10440,
+   "indexCount": 15660
+  },
+  {
+   "name": "d_win_2",
+   "texture": "derzhprom_d_win_2.png",
+   "baseColor": [
+    1.15,
+    1.18,
+    1.22,
+    1
+   ],
+   "metallic": 0,
+   "roughness": 0.25,
+   "emissive": [
+    0,
+    0,
+    0
+   ],
+   "emissiveStrength": 1,
+   "doubleSided": false,
+   "alphaClip": false,
+   "vertexCount": 9792,
+   "indexCount": 14688
+  },
+  {
+   "name": "d_stairGlass",
+   "texture": "derzhprom_d_stairGlass.png",
+   "baseColor": [
+    1.15,
+    1.2,
+    1.25,
+    1
+   ],
+   "metallic": 0,
+   "roughness": 0.2,
+   "emissive": [
+    0,
+    0,
+    0
+   ],
+   "emissiveStrength": 1,
+   "doubleSided": false,
+   "alphaClip": false,
+   "vertexCount": 2088,
+   "indexCount": 3132
+  },
+  {
+   "name": "d_roof",
+   "texture": "derzhprom_d_roof.png",
+   "baseColor": [
+    1,
+    1,
+    1,
+    1
+   ],
+   "metallic": 0.02,
+   "roughness": 0.9,
+   "emissive": [
+    0,
+    0,
+    0
+   ],
+   "emissiveStrength": 1,
+   "doubleSided": false,
+   "alphaClip": false,
+   "vertexCount": 11100,
+   "indexCount": 5352
+  },
+  {
+   "name": "d_wall",
+   "texture": "derzhprom_d_wall.png",
+   "baseColor": [
+    1,
+    1,
+    1,
+    1
+   ],
+   "metallic": 0.03,
+   "roughness": 0.88,
+   "emissive": [
+    0,
+    0,
+    0
+   ],
+   "emissiveStrength": 1,
+   "doubleSided": false,
+   "alphaClip": false,
+   "vertexCount": 10620,
+   "indexCount": 5502
+  },
+  {
+   "name": "d_plinth",
+   "texture": "derzhprom_d_plinth.png",
+   "baseColor": [
+    1,
+    1,
+    1,
+    1
+   ],
+   "metallic": 0.05,
+   "roughness": 0.78,
+   "emissive": [
+    0,
+    0,
+    0
+   ],
+   "emissiveStrength": 1,
+   "doubleSided": false,
+   "alphaClip": false,
+   "vertexCount": 3888,
+   "indexCount": 5358
+  },
+  {
+   "name": "d_granite",
+   "texture": null,
+   "baseColor": [
+    0.69,
+    0.678,
+    0.651,
+    1
+   ],
+   "metallic": 0.02,
+   "roughness": 0.86,
+   "emissive": [
+    0,
+    0,
+    0
+   ],
+   "emissiveStrength": 1,
+   "doubleSided": false,
+   "alphaClip": false,
+   "vertexCount": 120,
+   "indexCount": 180
+  },
+  {
+   "name": "d_doorBronze",
+   "texture": null,
+   "baseColor": [
+    0.227,
+    0.149,
+    0.114,
+    1
+   ],
+   "metallic": 0.1,
+   "roughness": 0.45,
+   "emissive": [
+    0,
+    0,
+    0
+   ],
+   "emissiveStrength": 1,
+   "doubleSided": false,
+   "alphaClip": false,
+   "vertexCount": 120,
+   "indexCount": 180
+  },
+  {
+   "name": "d_hallGlass",
+   "texture": "derzhprom_d_hallGlass.png",
+   "baseColor": [
+    1.15,
+    1.2,
+    1.25,
+    1
+   ],
+   "metallic": 0,
+   "roughness": 0.2,
+   "emissive": [
+    0,
+    0,
+    0
+   ],
+   "emissiveStrength": 1,
+   "doubleSided": false,
+   "alphaClip": false,
+   "vertexCount": 24,
+   "indexCount": 36
+  },
+  {
+   "name": "d_steel",
+   "texture": null,
+   "baseColor": [
+    0.173,
+    0.188,
+    0.196,
+    1
+   ],
+   "metallic": 0.1,
+   "roughness": 0.5,
+   "emissive": [
+    0,
+    0,
+    0
+   ],
+   "emissiveStrength": 1,
+   "doubleSided": false,
+   "alphaClip": false,
+   "vertexCount": 52715,
+   "indexCount": 79164
+  },
+  {
+   "name": "d_soffit",
+   "texture": null,
+   "baseColor": [
+    0.271,
+    0.278,
+    0.271,
+    1
+   ],
+   "metallic": 0.04,
+   "roughness": 0.9,
+   "emissive": [
+    0,
+    0,
+    0
+   ],
+   "emissiveStrength": 1,
+   "doubleSided": false,
+   "alphaClip": false,
+   "vertexCount": 144,
+   "indexCount": 216
+  },
+  {
+   "name": "d_sign",
+   "texture": "derzhprom_d_sign.png",
+   "baseColor": [
+    1,
+    1,
+    1,
+    1
+   ],
+   "metallic": 0,
+   "roughness": 0.6,
+   "emissive": [
+    0,
+    0,
+    0
+   ],
+   "emissiveStrength": 1,
+   "doubleSided": true,
+   "alphaClip": true,
+   "vertexCount": 4,
+   "indexCount": 6
+  },
+  {
+   "name": "d_towerRed",
+   "texture": null,
+   "baseColor": [
+    0.658,
+    0.18,
+    0.157,
+    1
+   ],
+   "metallic": 0.05,
+   "roughness": 0.5,
+   "emissive": [
+    0,
+    0,
+    0
+   ],
+   "emissiveStrength": 1,
+   "doubleSided": false,
+   "alphaClip": false,
+   "vertexCount": 2476,
+   "indexCount": 4452
+  },
+  {
+   "name": "d_towerWhite",
+   "texture": null,
+   "baseColor": [
+    0.898,
+    0.906,
+    0.918,
+    1
+   ],
+   "metallic": 0.05,
+   "roughness": 0.5,
+   "emissive": [
+    0,
+    0,
+    0
+   ],
+   "emissiveStrength": 1,
+   "doubleSided": false,
+   "alphaClip": false,
+   "vertexCount": 2016,
+   "indexCount": 3600
+  },
+  {
+   "name": "d_beacon",
+   "texture": null,
+   "baseColor": [
+    1,
+    0.169,
+    0.169,
+    1
+   ],
+   "metallic": 0,
+   "roughness": 0.2,
+   "emissive": [
+    1,
+    0.012983032338510335,
+    0.012983032338510335
+   ],
+   "emissiveStrength": 1.5,
+   "doubleSided": false,
+   "alphaClip": false,
+   "vertexCount": 169,
+   "indexCount": 792
+  }
+ ]
+}

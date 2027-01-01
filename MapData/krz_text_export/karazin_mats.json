@@ -1,0 +1,464 @@
+{
+ "groups": [
+  {
+   "name": "k_dome_white",
+   "texture": null,
+   "bump": null,
+   "bumpScale": 1,
+   "baseColor": [
+    0.86,
+    0.88,
+    0.9,
+    1
+   ],
+   "metallic": 0,
+   "roughness": 0.42,
+   "emissive": [
+    0,
+    0,
+    0
+   ],
+   "emissiveStrength": 1,
+   "doubleSided": false,
+   "vertexCount": 523,
+   "indexCount": 2232
+  },
+  {
+   "name": "k_km_portico",
+   "texture": "karazin_k_km_portico.png",
+   "bump": "karazin_b_k_km_portico.png",
+   "bumpScale": 0.16,
+   "baseColor": [
+    1,
+    1,
+    1,
+    1
+   ],
+   "metallic": 0,
+   "roughness": 0.78,
+   "emissive": [
+    0,
+    0,
+    0
+   ],
+   "emissiveStrength": 1,
+   "doubleSided": false,
+   "vertexCount": 3768,
+   "indexCount": 4212
+  },
+  {
+   "name": "k_window_dark",
+   "texture": null,
+   "bump": null,
+   "bumpScale": 1,
+   "baseColor": [
+    0.16,
+    0.21,
+    0.28,
+    1
+   ],
+   "metallic": 0,
+   "roughness": 0.2,
+   "emissive": [
+    0,
+    0,
+    0
+   ],
+   "emissiveStrength": 1,
+   "doubleSided": false,
+   "vertexCount": 1896,
+   "indexCount": 2376
+  },
+  {
+   "name": "k_trunk",
+   "texture": null,
+   "bump": null,
+   "bumpScale": 1,
+   "baseColor": [
+    0.3,
+    0.24,
+    0.18,
+    1
+   ],
+   "metallic": 0,
+   "roughness": 0.9,
+   "emissive": [
+    0,
+    0,
+    0
+   ],
+   "emissiveStrength": 1,
+   "doubleSided": false,
+   "vertexCount": 340,
+   "indexCount": 600
+  },
+  {
+   "name": "k_pine",
+   "texture": null,
+   "bump": null,
+   "bumpScale": 1,
+   "baseColor": [
+    0.16,
+    0.34,
+    0.22,
+    1
+   ],
+   "metallic": 0,
+   "roughness": 0.85,
+   "emissive": [
+    0,
+    0,
+    0
+   ],
+   "emissiveStrength": 1,
+   "doubleSided": false,
+   "vertexCount": 486,
+   "indexCount": 648
+  },
+  {
+   "name": "k_snow",
+   "texture": null,
+   "bump": null,
+   "bumpScale": 1,
+   "baseColor": [
+    0.88,
+    0.91,
+    0.95,
+    1
+   ],
+   "metallic": 0,
+   "roughness": 0.8,
+   "emissive": [
+    0,
+    0,
+    0
+   ],
+   "emissiveStrength": 1,
+   "doubleSided": false,
+   "vertexCount": 1962,
+   "indexCount": 2808
+  },
+  {
+   "name": "k_pine_blue",
+   "texture": null,
+   "bump": null,
+   "bumpScale": 1,
+   "baseColor": [
+    0.2,
+    0.36,
+    0.32,
+    1
+   ],
+   "metallic": 0,
+   "roughness": 0.85,
+   "emissive": [
+    0,
+    0,
+    0
+   ],
+   "emissiveStrength": 1,
+   "doubleSided": false,
+   "vertexCount": 324,
+   "indexCount": 432
+  },
+  {
+   "name": "k_km_brick",
+   "texture": "karazin_k_km_brick.png",
+   "bump": "karazin_b_k_km_brick.png",
+   "bumpScale": 0.28,
+   "baseColor": [
+    1,
+    1,
+    1,
+    1
+   ],
+   "metallic": 0,
+   "roughness": 0.86,
+   "emissive": [
+    0,
+    0,
+    0
+   ],
+   "emissiveStrength": 1,
+   "doubleSided": false,
+   "vertexCount": 240,
+   "indexCount": 360
+  },
+  {
+   "name": "k_km_trim",
+   "texture": null,
+   "bump": null,
+   "bumpScale": 1,
+   "baseColor": [
+    0.76052450467022,
+    0.6795424696265424,
+    0.514917665367466,
+    1
+   ],
+   "metallic": 0,
+   "roughness": 0.78,
+   "emissive": [
+    0,
+    0,
+    0
+   ],
+   "emissiveStrength": 1,
+   "doubleSided": false,
+   "vertexCount": 16248,
+   "indexCount": 24372
+  },
+  {
+   "name": "k_window",
+   "texture": "karazin_k_window.png",
+   "bump": null,
+   "bumpScale": 1,
+   "baseColor": [
+    1.45,
+    1.55,
+    1.7,
+    1
+   ],
+   "metallic": 0,
+   "roughness": 0.18,
+   "emissive": [
+    0,
+    0,
+    0
+   ],
+   "emissiveStrength": 1,
+   "doubleSided": false,
+   "vertexCount": 26736,
+   "indexCount": 40104
+  },
+  {
+   "name": "k_roof_tar",
+   "texture": "karazin_k_roof_tar.png",
+   "bump": null,
+   "bumpScale": 1,
+   "baseColor": [
+    1,
+    1,
+    1,
+    1
+   ],
+   "metallic": 0,
+   "roughness": 0.76,
+   "emissive": [
+    0,
+    0,
+    0
+   ],
+   "emissiveStrength": 1,
+   "doubleSided": false,
+   "vertexCount": 432,
+   "indexCount": 648
+  },
+  {
+   "name": "k_bronze",
+   "texture": null,
+   "bump": null,
+   "bumpScale": 1,
+   "baseColor": [
+    0.2,
+    0.17,
+    0.12,
+    1
+   ],
+   "metallic": 0.1,
+   "roughness": 0.45,
+   "emissive": [
+    0,
+    0,
+    0
+   ],
+   "emissiveStrength": 1,
+   "doubleSided": false,
+   "vertexCount": 384,
+   "indexCount": 576
+  },
+  {
+   "name": "k_frame",
+   "texture": null,
+   "bump": null,
+   "bumpScale": 1,
+   "baseColor": [
+    0.22,
+    0.22,
+    0.21,
+    1
+   ],
+   "metallic": 0,
+   "roughness": 0.55,
+   "emissive": [
+    0,
+    0,
+    0
+   ],
+   "emissiveStrength": 1,
+   "doubleSided": false,
+   "vertexCount": 408,
+   "indexCount": 612
+  },
+  {
+   "name": "k_granite",
+   "texture": "karazin_k_granite.png",
+   "bump": null,
+   "bumpScale": 1,
+   "baseColor": [
+    1,
+    1,
+    1,
+    1
+   ],
+   "metallic": 0,
+   "roughness": 0.72,
+   "emissive": [
+    0,
+    0,
+    0
+   ],
+   "emissiveStrength": 1,
+   "doubleSided": false,
+   "vertexCount": 720,
+   "indexCount": 1080
+  },
+  {
+   "name": "k_granite_dark",
+   "texture": "karazin_k_granite_dark.png",
+   "bump": null,
+   "bumpScale": 1,
+   "baseColor": [
+    1,
+    1,
+    1,
+    1
+   ],
+   "metallic": 0,
+   "roughness": 0.74,
+   "emissive": [
+    0,
+    0,
+    0
+   ],
+   "emissiveStrength": 1,
+   "doubleSided": false,
+   "vertexCount": 48,
+   "indexCount": 72
+  },
+  {
+   "name": "k_km_rustic",
+   "texture": "karazin_k_km_rustic.png",
+   "bump": "karazin_b_k_km_rustic.png",
+   "bumpScale": 0.45,
+   "baseColor": [
+    1,
+    1,
+    1,
+    1
+   ],
+   "metallic": 0,
+   "roughness": 0.9,
+   "emissive": [
+    0,
+    0,
+    0
+   ],
+   "emissiveStrength": 1,
+   "doubleSided": false,
+   "vertexCount": 192,
+   "indexCount": 288
+  },
+  {
+   "name": "k_iron",
+   "texture": null,
+   "bump": null,
+   "bumpScale": 1,
+   "baseColor": [
+    0.38,
+    0.39,
+    0.42,
+    1
+   ],
+   "metallic": 0.1,
+   "roughness": 0.5,
+   "emissive": [
+    0,
+    0,
+    0
+   ],
+   "emissiveStrength": 1,
+   "doubleSided": false,
+   "vertexCount": 72,
+   "indexCount": 108
+  },
+  {
+   "name": "k_kn_brick",
+   "texture": "karazin_k_kn_brick.png",
+   "bump": "karazin_b_k_kn_brick.png",
+   "bumpScale": 0.28,
+   "baseColor": [
+    1,
+    1,
+    1,
+    1
+   ],
+   "metallic": 0,
+   "roughness": 0.86,
+   "emissive": [
+    0,
+    0,
+    0
+   ],
+   "emissiveStrength": 1,
+   "doubleSided": false,
+   "vertexCount": 288,
+   "indexCount": 432
+  },
+  {
+   "name": "k_kn_trim",
+   "texture": null,
+   "bump": null,
+   "bumpScale": 1,
+   "baseColor": [
+    0.6866853124288864,
+    0.5972017883558645,
+    0.4452011945063733,
+    1
+   ],
+   "metallic": 0,
+   "roughness": 0.8,
+   "emissive": [
+    0,
+    0,
+    0
+   ],
+   "emissiveStrength": 1,
+   "doubleSided": false,
+   "vertexCount": 18912,
+   "indexCount": 28368
+  },
+  {
+   "name": "k_kn_col",
+   "texture": "karazin_k_km_portico.png",
+   "bump": "karazin_b_k_km_portico.png",
+   "bumpScale": 1,
+   "baseColor": [
+    0.7156935005005721,
+    0.6795424696265424,
+    0.5906188409113381,
+    1
+   ],
+   "metallic": 0,
+   "roughness": 0.78,
+   "emissive": [
+    0,
+    0,
+    0
+   ],
+   "emissiveStrength": 1,
+   "doubleSided": false,
+   "vertexCount": 120,
+   "indexCount": 180
+  }
+ ]
+}

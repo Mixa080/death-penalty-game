@@ -1,0 +1,84 @@
+# materials for derzhprom.obj
+newmtl d_reveal
+Kd 0.2310 0.2390 0.2350
+
+newmtl d_win_3
+Kd 1.1500 1.1800 1.2200
+map_Kd derzhprom_d_win_3.png
+
+newmtl d_trim
+Kd 1.0000 1.0000 1.0000
+map_Kd derzhprom_d_trim.png
+
+newmtl d_win_7
+Kd 1.1500 1.1800 1.2200
+map_Kd derzhprom_d_win_7.png
+
+newmtl d_win_0
+Kd 1.1500 1.1800 1.2200
+map_Kd derzhprom_d_win_0.png
+
+newmtl d_win_4
+Kd 1.1500 1.1800 1.2200
+map_Kd derzhprom_d_win_4.png
+
+newmtl d_win_5
+Kd 1.1500 1.1800 1.2200
+map_Kd derzhprom_d_win_5.png
+
+newmtl d_win_1
+Kd 1.1500 1.1800 1.2200
+map_Kd derzhprom_d_win_1.png
+
+newmtl d_win_6
+Kd 1.1500 1.1800 1.2200
+map_Kd derzhprom_d_win_6.png
+
+newmtl d_win_2
+Kd 1.1500 1.1800 1.2200
+map_Kd derzhprom_d_win_2.png
+
+newmtl d_stairGlass
+Kd 1.1500 1.2000 1.2500
+map_Kd derzhprom_d_stairGlass.png
+
+newmtl d_roof
+Kd 1.0000 1.0000 1.0000
+map_Kd derzhprom_d_roof.png
+
+newmtl d_wall
+Kd 1.0000 1.0000 1.0000
+map_Kd derzhprom_d_wall.png
+
+newmtl d_plinth
+Kd 1.0000 1.0000 1.0000
+map_Kd derzhprom_d_plinth.png
+
+newmtl d_granite
+Kd 0.6900 0.6780 0.6510
+
+newmtl d_doorBronze
+Kd 0.2270 0.1490 0.1140
+
+newmtl d_hallGlass
+Kd 1.1500 1.2000 1.2500
+map_Kd derzhprom_d_hallGlass.png
+
+newmtl d_steel
+Kd 0.1730 0.1880 0.1960
+
+newmtl d_soffit
+Kd 0.2710 0.2780 0.2710
+
+newmtl d_sign
+Kd 1.0000 1.0000 1.0000
+map_Kd derzhprom_d_sign.png
+
+newmtl d_towerRed
+Kd 0.6580 0.1800 0.1570
+
+newmtl d_towerWhite
+Kd 0.8980 0.9060 0.9180
+
+newmtl d_beacon
+Kd 1.0000 0.1690 0.1690

@@ -1,0 +1,87 @@
+# materials for kharkiv.obj
+newmtl wall
+Kd 0.8000 0.8000 0.8000
+
+newmtl wall2
+Kd 0.8000 0.8000 0.8000
+
+newmtl trim
+Kd 0.8000 0.8000 0.8000
+
+newmtl glass
+Kd 0.8000 0.8000 0.8000
+
+newmtl frame
+Kd 0.8000 0.8000 0.8000
+
+newmtl roof
+Kd 0.8000 0.8000 0.8000
+
+newmtl snow
+Kd 0.8000 0.8000 0.8000
+
+newmtl ground
+Kd 0.8000 0.8000 0.8000
+
+newmtl road
+Kd 0.8000 0.8000 0.8000
+
+newmtl walk
+Kd 0.8000 0.8000 0.8000
+
+newmtl mark
+Kd 0.8000 0.8000 0.8000
+
+newmtl olive
+Kd 0.8000 0.8000 0.8000
+
+newmtl dark
+Kd 0.8000 0.8000 0.8000
+
+newmtl khaki
+Kd 0.8000 0.8000 0.8000
+
+newmtl skin
+Kd 0.8000 0.8000 0.8000
+
+newmtl sand
+Kd 0.8000 0.8000 0.8000
+
+newmtl h1
+Kd 0.8000 0.8000 0.8000
+
+newmtl h2
+Kd 0.8000 0.8000 0.8000
+
+newmtl red
+Kd 0.8000 0.8000 0.8000
+
+newmtl car
+Kd 0.8000 0.8000 0.8000
+
+newmtl lit
+Kd 0.8000 0.8000 0.8000
+
+newmtl coop
+Kd 0.8000 0.8000 0.8000
+
+newmtl oda
+Kd 0.8000 0.8000 0.8000
+
+newmtl acad
+Kd 0.8000 0.8000 0.8000
+
+newmtl palace
+Kd 0.8000 0.8000 0.8000
+
+newmtl stone
+Kd 0.8000 0.8000 0.8000
+
+newmtl bronze
+Kd 0.8000 0.8000 0.8000
+
+newmtl blue
+Kd 0.8000 0.8000 0.8000
+
+newmtl grass
+Kd 0.8000 0.8000 0.8000
